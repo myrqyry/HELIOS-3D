@@ -37,7 +37,7 @@ export function useNucleation() {
 }
 
 function NucleationEvent() {
-  const { state: { isPlaying } } = useNucleation();
+  const { state: { isPlaying }, actions } = useNucleation();
   const phaseRef = useRef(0);
   const topLayer = useRef<THREE.Group>(null);
   const hopfion = useRef<THREE.Mesh>(null);
@@ -45,8 +45,8 @@ function NucleationEvent() {
   useFrame((_state, delta) => {
     if (!isPlaying) return;
 
-    // Increment phase based on time
-    phaseRef.current = (phaseRef.current + delta / 6) % 1; // 6s cycle
+    phaseRef.current = (phaseRef.current + delta / 6) % 1;
+    actions.setPhase(phaseRef.current);
     const phase = phaseRef.current;
 
     if (topLayer.current) {

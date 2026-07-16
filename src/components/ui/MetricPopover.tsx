@@ -21,7 +21,7 @@ export function MetricPopover({
   return (
     <PopoverPrimitive.Root>
       <PopoverPrimitive.Trigger asChild>
-        <button className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-amber/10 border border-amber/20 text-amber hover:bg-amber/20 transition-colors text-xs font-mono font-medium">
+        <button className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-amber/10 border border-amber/20 text-amber hover:bg-amber/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-colors text-xs font-mono font-medium">
           <span className="opacity-70">{label}:</span>
           <span>{value}</span>
         </button>

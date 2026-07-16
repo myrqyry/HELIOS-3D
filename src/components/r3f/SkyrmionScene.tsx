@@ -16,6 +16,16 @@ function NeelSkyrmion() {
     const tempQ = new THREE.Quaternion();
     const tempEuler = new THREE.Euler();
 
+    // Center core spin: Néel skyrmion has spin pointing down (-Z) at the center
+    const coreDir = new THREE.Vector3(0, 0, -1);
+    tempQ.setFromUnitVectors(up, coreDir);
+    tempEuler.setFromQuaternion(tempQ);
+    arr.push({
+      pos: [0, 0, 0],
+      rotation: [tempEuler.x, tempEuler.y, tempEuler.z] as [number, number, number],
+      color: '#ff6b1a',
+    });
+
     for (let l = 1; l <= layers; l++) {
       const radius = l * 0.3;
       const num = count * l;
@@ -23,22 +33,24 @@ function NeelSkyrmion() {
         const angle = (i / num) * Math.PI * 2;
         const x = Math.cos(angle) * radius;
         const y = Math.sin(angle) * radius;
-        
-        // Néel texture: spin rotates from Down (-Z) at center to Up (+Z) at edge
+
         const rotationAngle = (radius / (layers * 0.3)) * Math.PI;
         tempDir.set(
           Math.cos(angle) * Math.sin(rotationAngle),
           Math.sin(angle) * Math.sin(rotationAngle),
           -Math.cos(rotationAngle)
         ).normalize();
-        
+
         tempQ.setFromUnitVectors(up, tempDir);
         tempEuler.setFromQuaternion(tempQ);
-        
-        arr.push({ 
-          pos: [x, y, 0], 
-          rotation: [tempEuler.x, tempEuler.y, tempEuler.z] as [number, number, number], 
-          color: l === 1 ? '#ff6b1a' : '#7dd3fc' 
+
+        const fraction = l / layers;
+        const color = fraction < 0.4 ? '#ff6b1a' : '#7dd3fc';
+
+        arr.push({
+          pos: [x, y, 0],
+          rotation: [tempEuler.x, tempEuler.y, tempEuler.z] as [number, number, number],
+          color,
         });
       }
     }
@@ -68,7 +80,7 @@ function NeelSkyrmion() {
       {/* Spin Vectors using Instanced Mesh */}
       <Instances limit={arrows.length}>
         <coneGeometry args={[0.03, 0.12, 12]} />
-        <meshStandardMaterial emissiveIntensity={1} />
+        <meshStandardMaterial emissive="#7dd3fc" emissiveIntensity={0.6} />
         {arrows.map((a, i) => (
           <Instance 
             key={i} 

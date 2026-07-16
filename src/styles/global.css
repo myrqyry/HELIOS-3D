@@ -111,4 +111,9 @@
   .animate-fade-in-up {
     animation: none;
   }
+  .js-enabled .reveal-initial,
+  .js-enabled .hero-visual {
+    opacity: 1;
+    transform: none;
+  }
 }

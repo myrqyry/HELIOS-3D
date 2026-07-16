@@ -25,6 +25,13 @@ export function R3FCanvas({
   );
 }
 
+/**
+ * R3FControls — renders OrbitControls with optional auto-rotation.
+ *
+ * Pass `autoRotate={true}` for passive camera rotation when the scene
+ * has no internal `useFrame` rotation. Returns `null` when both
+ * `interactive` and `autoRotate` are `false`, producing a static camera.
+ */
 export function R3FControls({ 
   interactive, 
   autoRotate = false,

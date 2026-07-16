@@ -21,9 +21,13 @@ function SpinField() {
         const pz = (z - N / 2) * 0.4;
         const dist = Math.sqrt(px * px + pz * pz);
         
-        // Chirality: spin rotates based on distance from center
-        const angle = dist * 2.5;
-        tempDir.set(Math.sin(angle), Math.cos(angle), 0).normalize();
+        const phi = Math.atan2(pz, px);
+        const tiltAngle = Math.min(dist * 1.5, Math.PI);
+        tempDir.set(
+          Math.cos(phi) * Math.sin(tiltAngle),
+          Math.cos(tiltAngle),
+          Math.sin(phi) * Math.sin(tiltAngle)
+        ).normalize();
         
         tempQ.setFromUnitVectors(up, tempDir);
         tempEuler.setFromQuaternion(tempQ);

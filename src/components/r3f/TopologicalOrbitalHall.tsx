@@ -1,6 +1,5 @@
 import { useRef, useMemo, useEffect } from 'react';
-import { useFrame } from '@react-three/fiber';
-import { Float, Text, Billboard } from '@react-three/drei';
+import { Text, Billboard } from '@react-three/drei';
 import * as THREE from 'three';
 import { R3FCanvas, R3FControls, R3FEnvironment } from './R3FCanvas';
 import { directionToEuler } from '../../utils/three';
@@ -64,8 +63,12 @@ function Hall() {
     return lines;
   }, []);
 
+  const matRef = useRef<THREE.LineBasicMaterial | null>(null);
+
   const lineObjects = useMemo(() => {
+    matRef.current?.dispose();
     const mat = new THREE.LineBasicMaterial({ color: '#38bdf8', transparent: true, opacity: 0.3 });
+    matRef.current = mat;
     return currentLines.map((line) => {
       const geom = new THREE.BufferGeometry().setFromPoints(line);
       return new THREE.Line(geom, mat);
@@ -74,20 +77,11 @@ function Hall() {
 
   useEffect(() => {
     return () => {
-      lineObjects.forEach((line) => {
-        line.geometry.dispose();
-      });
-      if (lineObjects.length > 0) {
-        lineObjects[0].material.dispose();
-      }
+      lineObjects.forEach((line) => line.geometry.dispose());
+      matRef.current?.dispose();
+      matRef.current = null;
     };
   }, [lineObjects]);
-
-  useFrame((state) => {
-    if (group.current) {
-      group.current.rotation.y = state.clock.elapsedTime * 0.2;
-    }
-  });
 
   return (
     <group ref={group}>
@@ -119,9 +113,7 @@ export default function TopologicalOrbitalHallScene({ height = 'h-96', interacti
       <R3FEnvironment starsCount={5000} />
       <pointLight position={[10, 10, 10]} intensity={1.5} color="#7dd3fc" />
       <pointLight position={[-10, -10, -10]} intensity={1} color="#ff6b1a" />
-      <Float speed={1.5} rotationIntensity={0.5} floatIntensity={0.5}>
-        <Hall />
-      </Float>
+      <Hall />
       <R3FControls interactive={interactive} autoRotate={!interactive} autoRotateSpeed={0.5} />
     </R3FCanvas>
   );
