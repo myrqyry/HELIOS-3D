@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import type { CanvasProps } from '@react-three/fiber';
 import { OrbitControls, Stars } from '@react-three/drei';
@@ -34,10 +34,46 @@ export function R3FCanvas({
   children,
   fallback = 'Interactive 3D rendering is unavailable. The accompanying text describes this model.'
 }: R3FCanvasProps) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const [isNearViewport, setIsNearViewport] = useState(true);
+  const [documentVisible, setDocumentVisible] = useState(
+    () => typeof document === 'undefined' || document.visibilityState !== 'hidden',
+  );
+
+  useEffect(() => {
+    const element = containerRef.current;
+    if (!element || typeof IntersectionObserver === 'undefined') return undefined;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsNearViewport(entry?.isIntersecting ?? true),
+      { rootMargin: '160px 0px' },
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return undefined;
+    const onVisibilityChange = () => {
+      setDocumentVisible(document.visibilityState !== 'hidden');
+    };
+    document.addEventListener('visibilitychange', onVisibilityChange);
+    return () => document.removeEventListener('visibilitychange', onVisibilityChange);
+  }, []);
+
+  const shouldAnimate = isNearViewport && documentVisible;
+
   return (
-    <div className={`w-full ${height} rounded-lg border border-obsidian-3 ${className} overflow-hidden`}>
+    <div
+      ref={containerRef}
+      className={`w-full ${height} rounded-lg border border-obsidian-3 ${className} overflow-hidden`}
+    >
       <CanvasErrorBoundary fallback={<div className="flex h-full items-center justify-center p-6 text-center text-sm leading-relaxed text-parchment-2">{fallback}</div>}>
-        <Canvas camera={camera} dpr={[1, 1.5]}>
+        <Canvas
+          camera={camera}
+          dpr={[1, 1.5]}
+          frameloop={shouldAnimate ? 'always' : 'demand'}
+        >
           {children}
         </Canvas>
       </CanvasErrorBoundary>

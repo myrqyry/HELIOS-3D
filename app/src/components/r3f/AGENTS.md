@@ -27,6 +27,10 @@ const phase = getPhase(progress)
 
 - **Lazy loading**: Wrap each scene in `DeferredScene` (from `components/exhibit/`) to
   defer WebGL context creation until near-viewport.
+- **Render budget**: The shared `R3FCanvas` keeps a continuous frame loop only while
+  its exhibit is within a small viewport margin and the document is visible; offscreen
+  canvases fall back to demand rendering. Keep this centralized rather than adding
+  per-scene visibility polling.
 - **Phase as pure function**: Separate `get{Name}Phase(progress)` into a standalone
   module so it can be unit tested without rendering.
 - **Controls**: Wire pause/resume via `ExhibitControl` and a `paused` ref. When
