@@ -4,7 +4,7 @@ summary: "This file tracks the highest-impact HELIOS-3D claims, where they appea
 stage: current
 tags: []
 figures: []
-updated: 2026-07-19
+updated: 2026-10-12
 ---
 import ClaimsTable from '../../../components/ClaimsTable';
 
@@ -75,6 +75,11 @@ graph TD
         L50["Full-Field Optical Knot Mode Sorter<br>(Jaouni et al., arXiv 2026)"]:::lit
         L51["Photonic OAM Flux in Gauged Hopf Lattices<br>(Aaron Michael Kinder, arXiv 2026)"]:::lit
         L52["3D Vector Ptycho-Tomography of Skyrmions<br>(Binnie & Fang et al., 2026)"]:::lit
+        L53["Gate-tunable graphene spin filtering<br>(Yijie Lin et al. 2026)"]:::lit
+        L54["Wafer-scale p-type BCN FETs<br>(Chien-Chih Tseng et al. 2026)"]:::lit
+        L55["UOTe chiral-superlattice AFM response<br>(Thao Dinh et al. 2026)"]:::lit
+        L56["OuroWorld periodic 4DGS graphics<br>(You-Zhe Xie et al. 2026)"]:::lit
+        L57["CrSBr magnetically tunable polariton condensate<br>(Heng Zhang et al. 2026)"]:::lit
     end
 
     subgraph Simulation_Validation ["Lane 2: Simulation Validation (Executable Templates)"]
@@ -207,6 +212,11 @@ graph TD
 | Full-field phase-mask mode sorting achieves >93% distinguishability for 3D optical knot alphabets under environmental perturbations | `literature-review.mdx`, `proposed-fabrication-path-and-control.mdx` | Jaouni et al. (arXiv:2606.23438 2026) | Full-field optical mode sorting, DISH holography, Spin-ConfSeq readout, Milnor polynomials | High spatial mode overlap between high-order knots reduces channel efficiency | Verify phase-mask synthesis for DISH photonic hopfion write/read channels in optical simulations |
 | Photonic LG OAM flux coupling to gauged Hopf lattices demonstrates mean twist survival $S \approx 0.150$ at critical $\lambda t = 2$, holonomy-gap sign change across $\kappa_\star \approx 0.8513$, and golden-angle OAM mode correlations as photonic analogs to relativistic twisted fermion beams | `literature-review.mdx`, `gauged_hopf_oam_flux.py` | Aaron Michael Kinder (arXiv:2607.16520v1, July 2026) | Photonic OAM flux, gauged Hopf lattice, flux flywheels, relativistic fermion analogs, golden-angle mode packing | Strong gauge damping $\kappa \gg 1.0$ overwhelms topological twist retention | Verify multi-$\ell$ OAM flux deposition and holonomy-gap nulling in Python analysis module `analysis/gauged_hopf_oam_flux.py` |
 | Full-field soft X-ray vector ptycho-tomography at 707 eV reconstructs 3D dipole-stabilized skyrmion tubes (>0.4 µm³ volume, 8 nm resolution), revealing depth-dependent domain wall widths (23–40 nm), twisted surface-to-bulk helicities (±155° to ±30°), and fractional Hopf index H ≈ ±0.3 | `literature-review.mdx`, `vector_ptycho_hopf_reconstruction.py` | I. Binnie, H. Fang et al. (STROBE NSF, UC Berkeley, ALS LBNL, July 2026) | Soft X-ray ptycho-tomography, Fe/Gd multilayers, RESIRE-V vector tomography, Fourier-space Coulomb gauge | Phase retrieval convergence errors or structural distortion during FIB milling | Verify depth-dependent helicity twist and fractional Hopf index calculations in Python analysis module `analysis/vector_ptycho_hopf_reconstruction.py` |
+| Cobalt-contact magnetic proximity reverses graphene/hBN nonlocal spin signals under gate control, including at room temperature; >300 ohms and near-50% spin polarization are cryogenic measurements. | `literature-review.mdx` | Yijie Lin, Daniel Burrow et al. (Nature Communications); https://doi.org/10.1038/s41467-026-71915-w | Graphene/hBN Magnetic Proximity Spin Transport | No individual hopfion readout, no room-temperature 50% polarization benchmark. | Explore a gate-selectable spin injector or detector alongside a planar magnetic texture device. Validate under realistic sample/device conditions before promoting any HELIOS-specific claim. |
+| Wafer-scale monolayer BCN p-channel FETs achieve 100 cm²/V/s mobility, >0.9 mA/µm on-current and on/off ratio 10^8. | `literature-review.mdx` | Chien-Chih Tseng, Chang-Hsun Huang et al. (Nature); https://doi.org/10.1038/s41586-026-11047-9 | Wafer-Scale BCN Peripheral Electronics | No magnetism or hopfions in BCN; heterogeneous magnetic-stack integration is untested. | Evaluate ultrathin BCN as peripheral/gating electronics for a future stacked device. Validate under realistic sample/device conditions before promoting any HELIOS-specific claim. |
+| Chiral superlattice order in collinear AFM UOTe produces spin splitting, Berry curvature and spin-polarized current; anomalous Hall angle ~0.14 occurs near 150 K. | `literature-review.mdx` | Thao Dinh, Mengke Liu, Jian-Xiang Qiu et al. (Nature); https://doi.org/10.1038/s41586-026-11073-7 | Chiral-Superlattice Antiferromagnetic Transport | No room-temperature operation, magnetic soliton stabilization or complete HELIOS readout. | Investigate chiral structural modulation as a separate potential spin-transport route. Validate under realistic sample/device conditions before promoting any HELIOS-specific claim. |
+| Fourier-series 4D Gaussian Splatting deformations generate seamless periodic scene animations in a graphics pipeline. | `literature-review.mdx` | You-Zhe Xie, Ting-Wei Chou et al. (arXiv:2610.12461); https://arxiv.org/abs/2610.12461 | Periodic 4DGS Graphics (Not Physics) | Synthesized motion is not LLG dynamics, measured magnetic texture evolution or validated topological data. | Consider periodic animation components downstream of separately validated simulation outputs, without treating them as evidence. Validate under realistic sample/device conditions before promoting any HELIOS-specific claim. |
+| CrSBr microwires in optical cavities exhibit magnetically tunable exciton–polariton condensation, with condensate-energy shifts up to 10.5 meV at 2 T. | `literature-review.mdx` | Heng Zhang, Niloufar Nilforoushan et al. (Nature Materials); https://doi.org/10.1038/s41563-026-02751-y | Magnetically Tunable CrSBr Polaritons | No hopfion-specific optical readout or room-temperature operating device demonstrated. | Explore a future magnon-to-optical sensing interface only after measuring coupling from an actual texture. Validate under realistic sample/device conditions before promoting any HELIOS-specific claim. |
 
 ## Detailed Claims
 
@@ -728,4 +738,37 @@ graph TD
 **Failure/blocker notes:** Beam energy drift ($>1\text{ eV}$) or angular misalignment during tilt series introduces artificial topological defects that require absorption correction and iterative registration refinement.
 
 
+### Graphene/hBN Magnetic Proximity Spin Transport
+**Claim level:** External method demonstrated; HELIOS integration proposed
+**Source:** Yijie Lin, Daniel Burrow et al., *Spin magnetic proximity effect in graphene superlattices*, Nature Communications (2026-04-15). https://doi.org/10.1038/s41467-026-71915-w
+**Supported statement:** Cobalt-contact magnetic proximity reverses graphene/hBN nonlocal spin signals under gate control, including at room temperature; >300 ohms and near-50% spin polarization are cryogenic measurements. `[DEMONSTRATED]`
+**HELIOS relevance:** Explore a gate-selectable spin injector or detector alongside a planar magnetic texture device. `[PROPOSED]`
+**Does not support:** No individual hopfion readout, no room-temperature 50% polarization benchmark.
 
+### Wafer-Scale BCN Peripheral Electronics
+**Claim level:** External method demonstrated; HELIOS integration proposed
+**Source:** Chien-Chih Tseng, Chang-Hsun Huang et al., *Wafer-scale epitaxy growth of high-mobility p-type boron carbon nitride*, Nature (2026-09-30). https://doi.org/10.1038/s41586-026-11047-9
+**Supported statement:** Wafer-scale monolayer BCN p-channel FETs achieve 100 cm²/V/s mobility, >0.9 mA/µm on-current and on/off ratio 10^8. `[DEMONSTRATED]`
+**HELIOS relevance:** Evaluate ultrathin BCN as peripheral/gating electronics for a future stacked device. `[PROPOSED]`
+**Does not support:** No magnetism or hopfions in BCN; heterogeneous magnetic-stack integration is untested.
+
+### Chiral-Superlattice Antiferromagnetic Transport
+**Claim level:** External method demonstrated; HELIOS integration proposed
+**Source:** Thao Dinh, Mengke Liu, Jian-Xiang Qiu et al., *A chiral superlattice route to spin-split topological antiferromagnetism*, Nature (2026-10-07). https://doi.org/10.1038/s41586-026-11073-7
+**Supported statement:** Chiral superlattice order in collinear AFM UOTe produces spin splitting, Berry curvature and spin-polarized current; anomalous Hall angle ~0.14 occurs near 150 K. `[DEMONSTRATED]`
+**HELIOS relevance:** Investigate chiral structural modulation as a separate potential spin-transport route. `[PROPOSED]`
+**Does not support:** No room-temperature operation, magnetic soliton stabilization or complete HELIOS readout.
+
+### Periodic 4DGS Graphics (Not Physics)
+**Claim level:** External method demonstrated; HELIOS integration proposed
+**Source:** You-Zhe Xie, Ting-Wei Chou et al., *OuroWorld: Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs*, arXiv:2610.12461 (2026-10-08). https://arxiv.org/abs/2610.12461
+**Supported statement:** Fourier-series 4D Gaussian Splatting deformations generate seamless periodic scene animations in a graphics pipeline. `[DEMONSTRATED]`
+**HELIOS relevance:** Consider periodic animation components downstream of separately validated simulation outputs, without treating them as evidence. `[PROPOSED]`
+**Does not support:** Synthesized motion is not LLG dynamics, measured magnetic texture evolution or validated topological data.
+
+### Magnetically Tunable CrSBr Polaritons
+**Claim level:** External method demonstrated; HELIOS integration proposed
+**Source:** Heng Zhang, Niloufar Nilforoushan et al., *Magnetic control of an exciton–polariton condensate in a van der Waals magnet*, Nature Materials (2026-10-08). https://doi.org/10.1038/s41563-026-02751-y
+**Supported statement:** CrSBr microwires in optical cavities exhibit magnetically tunable exciton–polariton condensation, with condensate-energy shifts up to 10.5 meV at 2 T. `[DEMONSTRATED]`
+**HELIOS relevance:** Explore a future magnon-to-optical sensing interface only after measuring coupling from an actual texture. `[PROPOSED]`
+**Does not support:** No hopfion-specific optical readout or room-temperature operating device demonstrated.

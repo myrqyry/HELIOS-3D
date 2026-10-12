@@ -70,6 +70,11 @@ const accessibleRecordIds = new Set([
   'jaouni-ghobadi-knot-sorter-2026',
   'kinder-gauged-hopf-oam-flux-2026',
   'binnie-fang-vector-ptycho-hopf-2026',
+  'lin-spin-proximity-graphene-2026',
+  'tseng-bcn-p-channel-2026',
+  'dinh-uote-chiral-afm-2026',
+  'xie-ouroworld-periodic-4dgs-2026',
+  'zhang-crsbr-polariton-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {

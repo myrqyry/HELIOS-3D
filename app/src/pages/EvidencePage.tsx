@@ -61,6 +61,11 @@ export const groups: EvidenceGroup[] = [
       { claim: 'Full-field mode sorting using optimized phase-only elements achieves >93% distinguishability for 3D optical knot alphabets (Hopf link, trefoil, cinquefoil) under environmental perturbations.', tag: 'DEMONSTRATED', source: 'Tareq Jaouni, Roohollah Ghobadi, & Ebrahim Karimi (arXiv:2606.23438, 2026)' },
       { claim: 'Photonic LG OAM flux coupling to gauged Hopf lattices with discrete flux flywheels demonstrates persistent non-diffractive core features, mean survival ≈ 0.150 at critical λt = 2, and golden-angle OAM mode ladder correlations as topological analogs of relativistic twisted fermion beams.', tag: 'DEMONSTRATED', source: 'Aaron Michael Kinder (arXiv:2607.16520v1, 2026)' },
       { claim: 'Full-field soft X-ray vector ptycho-tomography at 707 eV reconstructs 3D dipole-stabilized skyrmion tubes (>0.4 µm³ volume, 8 nm resolution), revealing depth-dependent domain wall widths (23–40 nm), twisted surface-to-bulk helicities (±155° to ±30°), and fractional Hopf index H ≈ ±0.3.', tag: 'DEMONSTRATED', source: 'I. Binnie, H. Fang et al. (STROBE NSF, UC Berkeley, ALS LBNL, 2026)' },
+      { claim: "Cobalt-contact magnetic proximity reverses graphene/hBN nonlocal spin signals under gate control, including at room temperature; >300 ohms and near-50% spin polarization are cryogenic measurements.", tag: 'DEMONSTRATED', source: "Yijie Lin, Daniel Burrow et al. (Nature Communications)" },
+      { claim: "Wafer-scale monolayer BCN p-channel FETs achieve 100 cm²/V/s mobility, >0.9 mA/µm on-current and on/off ratio 10^8.", tag: 'DEMONSTRATED', source: "Chien-Chih Tseng, Chang-Hsun Huang et al. (Nature)" },
+      { claim: "Chiral superlattice order in collinear AFM UOTe produces spin splitting, Berry curvature and spin-polarized current; anomalous Hall angle ~0.14 occurs near 150 K.", tag: 'DEMONSTRATED', source: "Thao Dinh, Mengke Liu, Jian-Xiang Qiu et al. (Nature)" },
+      { claim: "Fourier-series 4D Gaussian Splatting deformations generate seamless periodic scene animations in a graphics pipeline.", tag: 'DEMONSTRATED', source: "You-Zhe Xie, Ting-Wei Chou et al. (arXiv:2610.12461)" },
+      { claim: "CrSBr microwires in optical cavities exhibit magnetically tunable exciton–polariton condensation, with condensate-energy shifts up to 10.5 meV at 2 T.", tag: 'DEMONSTRATED', source: "Heng Zhang, Niloufar Nilforoushan et al. (Nature Materials)" },
     ],
   },
   {
@@ -93,6 +98,10 @@ export const groups: EvidenceGroup[] = [
       { claim: 'Super-Moiré Interfacial DMI Stressor Films (IrMn/CoFeB/Pt S-SAF) are proposed to lock 3D hopfion binding energy (>50 k_B T) up to 400 K.', tag: 'PROPOSED', source: 'HELIOS-3D Theoretical Design Group' },
       { claim: 'CTE-Graded Nanolaminates (ALD TiO₂/Al₂O₃) and nanocomposite photoresins (TiN/SiO₂) are proposed to suppress 3D scaffold delamination under thermal cycling.', tag: 'PROPOSED', source: 'HELIOS-3D Theoretical Design Group' },
       { claim: 'Near-Field Spin-Galvanic Plasmonic Micro-Cavities (Si₃N₄/Au + 2D TMDs) are proposed to reduce GHz microwave readout power by >100x.', tag: 'PROPOSED', source: 'HELIOS-3D Theoretical Design Group' },
+      { claim: "Explore a gate-selectable spin injector or detector alongside a planar magnetic texture device. No individual hopfion readout, no room-temperature 50% polarization benchmark.", tag: 'PROPOSED', source: "HELIOS inference from Yijie Lin, Daniel Burrow et al." },
+      { claim: "Evaluate ultrathin BCN as peripheral/gating electronics for a future stacked device. No magnetism or hopfions in BCN; heterogeneous magnetic-stack integration is untested.", tag: 'PROPOSED', source: "HELIOS inference from Chien-Chih Tseng, Chang-Hsun Huang et al." },
+      { claim: "Investigate chiral structural modulation as a separate potential spin-transport route. No room-temperature operation, magnetic soliton stabilization or complete HELIOS readout.", tag: 'PROPOSED', source: "HELIOS inference from Thao Dinh, Mengke Liu, Jian-Xiang Qiu et al." },
+      { claim: "Explore a future magnon-to-optical sensing interface only after measuring coupling from an actual texture. No hopfion-specific optical readout or room-temperature operating device demonstrated.", tag: 'PROPOSED', source: "HELIOS inference from Heng Zhang, Niloufar Nilforoushan et al." },
     ],
   },
 ];

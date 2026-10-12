@@ -7,6 +7,23 @@ describe('source registry', () => {
     expect(sourceRegistry.some((source) => source.id === 'xiong-confseq-2026')).toBe(true);
   });
 
+  it('keeps the corrected Binnie source and verified October research identifiers', () => {
+    const expected = [
+      ['binnie-fang-vector-ptycho-hopf-2026', 'https://arxiv.org/abs/2606.27365'],
+      ['lin-spin-proximity-graphene-2026', 'https://doi.org/10.1038/s41467-026-71915-w'],
+      ['tseng-bcn-p-channel-2026', 'https://doi.org/10.1038/s41586-026-11047-9'],
+      ['dinh-uote-chiral-afm-2026', 'https://doi.org/10.1038/s41586-026-11073-7'],
+      ['xie-ouroworld-periodic-4dgs-2026', 'https://arxiv.org/abs/2610.12461'],
+      ['zhang-crsbr-polariton-2026', 'https://doi.org/10.1038/s41563-026-02751-y'],
+    ];
+
+    for (const [id, url] of expected) {
+      const source = sourceRegistry.find((entry) => entry.id === id);
+      expect(source?.url).toBe(url);
+      expect(source?.status).toBe('accessible');
+    }
+  });
+
   it('does not report an incomplete registry as fully verified', () => {
     const summary = getSourceVerificationSummary();
     expect(summary['missing-url']).toBeGreaterThan(0);

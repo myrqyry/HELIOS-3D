@@ -4,7 +4,7 @@ summary: "Interactive evidence mapping and literature analysis for HELIOS-3D."
 stage: established
 tags: ["DEMONSTRATED", "INFERRED", "PROPOSED"]
 figures: []
-updated: 2026-07-19
+updated: 2026-10-12
 ---
 import LiteratureTimeline from '../../../components/charts/LiteratureTimeline.tsx';
 import { ExpandableChunk, TermTooltip, MetricPopover } from '../../../components/ui';
@@ -776,6 +776,68 @@ Gao et al. (2026) demonstrate that high-dielectric **SrTiO3** substrates can tun
 
 
 
+## Verified 2026 Research: Spin Interfaces, Materials and Visualization
+
+<ExpandableChunk title="Graphene/hBN Magnetic Proximity Spin Transport (Yijie Lin, 2026)" summary="Gate-tunable graphene spin filtering">
+
+Yijie Lin, Daniel Burrow et al., *Spin magnetic proximity effect in graphene superlattices*, Nature Communications. https://doi.org/10.1038/s41467-026-71915-w
+
+**Source result:** Cobalt-contact magnetic proximity reverses graphene/hBN nonlocal spin signals under gate control, including at room temperature; >300 ohms and near-50% spin polarization are cryogenic measurements. `[DEMONSTRATED]`
+
+**HELIOS application:** Explore a gate-selectable spin injector or detector alongside a planar magnetic texture device. `[PROPOSED]`
+
+**Boundary:** No individual hopfion readout, no room-temperature 50% polarization benchmark.
+
+</ExpandableChunk>
+
+<ExpandableChunk title="Wafer-Scale BCN Peripheral Electronics (Chien-Chih Tseng, 2026)" summary="Wafer-scale p-type BCN FETs">
+
+Chien-Chih Tseng, Chang-Hsun Huang et al., *Wafer-scale epitaxy growth of high-mobility p-type boron carbon nitride*, Nature. https://doi.org/10.1038/s41586-026-11047-9
+
+**Source result:** Wafer-scale monolayer BCN p-channel FETs achieve 100 cm²/V/s mobility, >0.9 mA/µm on-current and on/off ratio 10^8. `[DEMONSTRATED]`
+
+**HELIOS application:** Evaluate ultrathin BCN as peripheral/gating electronics for a future stacked device. `[PROPOSED]`
+
+**Boundary:** No magnetism or hopfions in BCN; heterogeneous magnetic-stack integration is untested.
+
+</ExpandableChunk>
+
+<ExpandableChunk title="Chiral-Superlattice Antiferromagnetic Transport (Thao Dinh, 2026)" summary="UOTe chiral-superlattice AFM response">
+
+Thao Dinh, Mengke Liu, Jian-Xiang Qiu et al., *A chiral superlattice route to spin-split topological antiferromagnetism*, Nature. https://doi.org/10.1038/s41586-026-11073-7
+
+**Source result:** Chiral superlattice order in collinear AFM UOTe produces spin splitting, Berry curvature and spin-polarized current; anomalous Hall angle ~0.14 occurs near 150 K. `[DEMONSTRATED]`
+
+**HELIOS application:** Investigate chiral structural modulation as a separate potential spin-transport route. `[PROPOSED]`
+
+**Boundary:** No room-temperature operation, magnetic soliton stabilization or complete HELIOS readout.
+
+</ExpandableChunk>
+
+<ExpandableChunk title="Periodic 4DGS Graphics (Not Physics) (You-Zhe Xie, 2026)" summary="OuroWorld periodic 4DGS graphics">
+
+You-Zhe Xie, Ting-Wei Chou et al., *OuroWorld: Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs*, arXiv:2610.12461. https://arxiv.org/abs/2610.12461
+
+**Source result:** Fourier-series 4D Gaussian Splatting deformations generate seamless periodic scene animations in a graphics pipeline. `[DEMONSTRATED]`
+
+**HELIOS application:** Consider periodic animation components downstream of separately validated simulation outputs, without treating them as evidence. `[PROPOSED]`
+
+**Boundary:** Synthesized motion is not LLG dynamics, measured magnetic texture evolution or validated topological data.
+
+</ExpandableChunk>
+
+<ExpandableChunk title="Magnetically Tunable CrSBr Polaritons (Heng Zhang, 2026)" summary="CrSBr magnetically tunable polariton condensate">
+
+Heng Zhang, Niloufar Nilforoushan et al., *Magnetic control of an exciton–polariton condensate in a van der Waals magnet*, Nature Materials. https://doi.org/10.1038/s41563-026-02751-y
+
+**Source result:** CrSBr microwires in optical cavities exhibit magnetically tunable exciton–polariton condensation, with condensate-energy shifts up to 10.5 meV at 2 T. `[DEMONSTRATED]`
+
+**HELIOS application:** Explore a future magnon-to-optical sensing interface only after measuring coupling from an actual texture. `[PROPOSED]`
+
+**Boundary:** No hopfion-specific optical readout or room-temperature operating device demonstrated.
+
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -949,3 +1011,10 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: 2026 Interface, Electronics and Graphics Studies
+- **Lin et al.** — graphene/hBN spin-transport measurements; room-temperature signal reversal is distinct from cryogenic peak polarization.
+- **Tseng et al.** — wafer-scale BCN p-type channels for potential peripheral circuitry, not magnetic hosting.
+- **Dinh et al.** — UOTe chiral superlattice as a 150 K AFM spin-transport mechanism.
+- **Zhang et al.** — magnetic tunability of CrSBr polariton condensation; no hopfion readout.
+- **Xie et al.** — OuroWorld periodic graphics, not physical dynamics.
