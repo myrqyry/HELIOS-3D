@@ -76,6 +76,7 @@ const accessibleRecordIds = new Set([
   'xie-ouroworld-periodic-4dgs-2026',
   'zhang-crsbr-polariton-2026',
   'qiu-huang-perovskite-spin-cascade-2026',
+  'wang-yu-helical-edge-altermagnet-stm-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {

@@ -1611,6 +1611,34 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 64,
     },
   },
+  {
+    id: 'wang-yu-helical-edge-altermagnet-stm-2026',
+    title: 'Atomic-scale spin sensing of a 2D d-wave altermagnet via helical tunneling',
+    source: 'Zhuying Wang, Shuikang Yu, Xingkai Cheng, Xiaoyu Xiao et al. (Nature 2026)',
+    url: 'https://doi.org/10.1038/s41586-026-11257-1',
+    publishedAt: '2026-10-13',
+    stage: 'established',
+    tags: [
+      'altermagnetism',
+      'helical-edge-states',
+      'topological-stm',
+      'spin-sensitive-quasiparticle-interference',
+      'kv2se2o',
+      'alpha-bi4br4',
+      'atomic-scale-magnetic-metrology',
+    ],
+    summary:
+      'Helical edge states in an alpha-Bi4Br4 scanning tunnelling microscope tip permit spin-sensitive atomic imaging. Real-space sublattice mapping, field-sensitive spectroscopy and bias-reversing quasiparticle interference provide converging evidence for d-wave altermagnetism in the surface layer of KV2Se2O. Applying the technique to HELIOS magnetic textures is an untested measurement proposal, not a device demonstration.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'wang-yu-helical-edge-altermagnet-stm-2026',
+      year: 2026,
+      title: 'Helical-Edge STM of 2D d-Wave Altermagnetism (Wang et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 65,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);

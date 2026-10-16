@@ -81,6 +81,7 @@ graph TD
         L56["OuroWorld periodic 4DGS graphics<br>(You-Zhe Xie et al. 2026)"]:::lit
         L57["CrSBr magnetically tunable polariton condensate<br>(Heng Zhang et al. 2026)"]:::lit
         L58["Room-temperature chiral quantum wells<br>spin cascade (Qiu et al. 2026)"]:::lit
+        L59["Helical-Edge STM of Surface d-Wave<br>Altermagnetism (Wang et al. 2026)"]:::lit
     end
 
     subgraph Simulation_Validation ["Lane 2: Simulation Validation (Executable Templates)"]
@@ -219,6 +220,8 @@ graph TD
 | Fourier-series 4D Gaussian Splatting deformations generate seamless periodic scene animations in a graphics pipeline. | `literature-review.mdx` | You-Zhe Xie, Ting-Wei Chou et al. (arXiv:2610.12461); https://arxiv.org/abs/2610.12461 | Periodic 4DGS Graphics (Not Physics) | Synthesized motion is not LLG dynamics, measured magnetic texture evolution or validated topological data. | Consider periodic animation components downstream of separately validated simulation outputs, without treating them as evidence. Validate under realistic sample/device conditions before promoting any HELIOS-specific claim. |
 | CrSBr microwires in optical cavities exhibit magnetically tunable exciton–polariton condensation, with condensate-energy shifts up to 10.5 meV at 2 T. | `literature-review.mdx` | Heng Zhang, Niloufar Nilforoushan et al. (Nature Materials); https://doi.org/10.1038/s41563-026-02751-y | Magnetically Tunable CrSBr Polaritons | No hopfion-specific optical readout or room-temperature operating device demonstrated. | Explore a future magnon-to-optical sensing interface only after measuring coupling from an actual texture. Validate under realistic sample/device conditions before promoting any HELIOS-specific claim. |
 | Oriented chiral halide-perovskite multiple quantum wells enable approximately 5 ns spin coherence at room temperature through spin cascade; the paper separately reports over 80% spin-dependent charge-transport polarization | `literature-review.mdx` | Qiu, Huang et al., Nature Photonics (2026); DOI: `10.1038/s41566-026-02027-6` | Chiral spin transport and photonic interfaces | No measured coupling to magnetic textures; perovskite stability and integration losses untested; performance figures are not HELIOS device metrics | Measure interfacial spin injection/filtering and temperature-dependent polarization in a candidate magnetic device before promoting the integration concept |
+
+| Helical-edge-mode STM tips based on alpha-Bi4Br4 reveal atomic-scale spin-sensitive imaging and bias-reversing scattering anisotropy; real- and momentum-space observations support d-wave altermagnetism at the KV2Se2O surface | `literature-review.mdx` | Wang, Yu, Cheng, Xiao et al., Nature (2026); DOI: `10.1038/s41586-026-11257-1` | Altermagnet metrology, spin-sensitive STM, quasiparticle interference | Surface-specific result; cannot infer bulk order, room-temperature operation, device-scale readout, or hopfion detection | Reproduce bias-reversal and nonmagnetic-tip controls on candidate planar magnetic films; separately demonstrate magnetic-texture specificity before considering HELIOS readout |
 
 
 ## Detailed Claims
@@ -785,3 +788,13 @@ graph TD
 **HELIOS relevance:** Investigate whether cascaded chiral layers could improve spin filtering, spin transfer or circularly polarized optical sensing next to a planar magnetic-texture demonstrator. `[PROPOSED]`
 **Does not support:** Individual hopfion/skyrmion readout, magnetic memory switching, or 5 ns and >80% performance in a HELIOS magnetic interface.
 **Failure/blocker notes:** Interfacial spin loss, compatibility with magnetic films, perovskite chemical stability and operational lifetime require independent testing.
+
+
+### Atomic-Scale Helical-Edge Tunnelling Microscopy of d-Wave Altermagnets
+**Claim level:** Experimental spin-sensitive microscopy and converging surface-order evidence; HELIOS metrology proposed
+**Subsystem:** Atomic-scale spin-sensitive metrology, topological edge states, compensated altermagnets, quasiparticle-interference mapping
+**Source:** Zhuying Wang, Shuikang Yu, Xingkai Cheng, Xiaoyu Xiao et al., *Atomic-scale spin sensing of a 2D d-wave altermagnet via helical tunneling*, *Nature* (13 October 2026), DOI: `10.1038/s41586-026-11257-1`; preprint arXiv:2512.23290.
+**Supported statement:** An STM tip fashioned from the higher-order topological insulator alpha-Bi4Br4 retains helical edge-mode sensitivity. Atomically registered real-space images map inequivalent V sites and density-wave modulation in KV2Se2O; magnetic-field spectroscopy probes oppositely shifting quasiparticle excitations along orthogonal axes. Spin-sensitive quasiparticle interference rotates its dominant anisotropy by 90 degrees upon bias reversal, unlike conventional nonmagnetic STM tips. Together with controls and theoretical analysis, these constitute converging evidence for d-wave altermagnetic order **in the surface layer**. `[DEMONSTRATED]`
+**HELIOS relevance:** Examine helical-edge-tip STM as a *research measurement* for validating surface magnetic symmetry and spin-sensitive electronic contrast in suitable planar candidate material stacks. Maintain nonmagnetic tip and bias reversal as controls. `[PROPOSED]`
+**Does not support:** Direct hopfion imaging, measured HELIOS magnetic switching or electronic readout, bulk altermagnetic order throughout KV2Se2O, room-temperature sensing, or scalable on-chip instrumentation.
+**Failure/blocker notes:** Requires high-quality cleavable/sample surfaces and tip-dependent spin selectivity; separating bias reversal from electronic/structural contrast needs repeated nonmagnetic controls and spatial registration. Transfer to textured magnetic multilayers is untested.
