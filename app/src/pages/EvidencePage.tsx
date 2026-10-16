@@ -68,6 +68,7 @@ export const groups: EvidenceGroup[] = [
       { claim: "CrSBr microwires in optical cavities exhibit magnetically tunable exciton–polariton condensation, with condensate-energy shifts up to 10.5 meV at 2 T.", tag: 'DEMONSTRATED', source: "Heng Zhang, Niloufar Nilforoushan et al. (Nature Materials)" },
       { claim: 'Chiral perovskite multiple quantum wells achieve ~5 ns spin coherence at room temperature through spin cascading; the paper separately reports over 80% spin-dependent charge transport polarization.', tag: 'DEMONSTRATED', source: 'Qiu, Huang et al., Nature Photonics (2026)' },
       { claim: 'An alpha-Bi4Br4 helical-edge STM probe resolves atomic-scale spin-sensitive signals and bias-reversing d-wave quasiparticle interference, supporting surface altermagnetic order in KV2Se2O.', tag: 'DEMONSTRATED', source: 'Wang, Yu et al., Nature (2026)' },
+      { claim: 'Ultrafast second-harmonic circular dichroism of monolayer WSe₂ allows model-based extraction of resonant electronic Berry curvature (6.2 ± 1.4 Å²) under optically broken time-reversal symmetry.', tag: 'DEMONSTRATED', source: 'Tornow, Herrmann et al., Nature Photonics (2026)' },
     ],
   },
   {
@@ -106,6 +107,7 @@ export const groups: EvidenceGroup[] = [
       { claim: "Explore a future magnon-to-optical sensing interface only after measuring coupling from an actual texture. No hopfion-specific optical readout or room-temperature operating device demonstrated.", tag: 'PROPOSED', source: "HELIOS inference from Heng Zhang, Niloufar Nilforoushan et al." },
       { claim: 'Evaluate multi-well spin cascading as a chiral spin filtering or optical-polarization interface. Coupling to a HELIOS magnetic texture or readout path remains untested.', tag: 'PROPOSED', source: 'HELIOS hypothesis from Qiu et al. (2026)' },
       { claim: 'Evaluate helical-edge spin-sensitive STM as a validation method for candidate planar HELIOS magnetic films; no hopfion-specific detection or practical device readout was shown.', tag: 'PROPOSED', source: 'HELIOS measurement hypothesis from Wang et al. (2026)' },
+      { claim: 'Assess nonlinear optical circular dichroism as a diagnostic for band Berry curvature in compatible HELIOS candidate thin films; magnetic hopfion topology and working readout are not established by this optical experiment.', tag: 'PROPOSED', source: 'HELIOS optical-metrology hypothesis from Tornow et al. (2026)' },
     ],
   },
 ];

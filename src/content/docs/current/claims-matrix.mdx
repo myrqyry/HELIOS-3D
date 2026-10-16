@@ -82,6 +82,7 @@ graph TD
         L57["CrSBr magnetically tunable polariton condensate<br>(Heng Zhang et al. 2026)"]:::lit
         L58["Room-temperature chiral quantum wells<br>spin cascade (Qiu et al. 2026)"]:::lit
         L59["Helical-Edge STM of Surface d-Wave<br>Altermagnetism (Wang et al. 2026)"]:::lit
+        L60["Ultrafast SHG Circular Dichroism<br>Berry Curvature (Tornow et al. 2026)"]:::lit
     end
 
     subgraph Simulation_Validation ["Lane 2: Simulation Validation (Executable Templates)"]
@@ -222,6 +223,8 @@ graph TD
 | Oriented chiral halide-perovskite multiple quantum wells enable approximately 5 ns spin coherence at room temperature through spin cascade; the paper separately reports over 80% spin-dependent charge-transport polarization | `literature-review.mdx` | Qiu, Huang et al., Nature Photonics (2026); DOI: `10.1038/s41566-026-02027-6` | Chiral spin transport and photonic interfaces | No measured coupling to magnetic textures; perovskite stability and integration losses untested; performance figures are not HELIOS device metrics | Measure interfacial spin injection/filtering and temperature-dependent polarization in a candidate magnetic device before promoting the integration concept |
 
 | Helical-edge-mode STM tips based on alpha-Bi4Br4 reveal atomic-scale spin-sensitive imaging and bias-reversing scattering anisotropy; real- and momentum-space observations support d-wave altermagnetism at the KV2Se2O surface | `literature-review.mdx` | Wang, Yu, Cheng, Xiao et al., Nature (2026); DOI: `10.1038/s41586-026-11257-1` | Altermagnet metrology, spin-sensitive STM, quasiparticle interference | Surface-specific result; cannot infer bulk order, room-temperature operation, device-scale readout, or hopfion detection | Reproduce bias-reversal and nonmagnetic-tip controls on candidate planar magnetic films; separately demonstrate magnetic-texture specificity before considering HELIOS readout |
+
+| Two-colour second-harmonic circular dichroism of monolayer WSe2 estimates local electronic Berry curvature of 6.2 ± 1.4 Å² using a resonance-specific analytical model under optical time-reversal-symmetry breaking | `literature-review.mdx` | Tornow et al., Nature Photonics (2026); DOI: `10.1038/s41566-026-02025-8` | Ultrafast optical quantum-geometry metrology | Proportionality is derived for a single optical resonance, with caveats for multiple transitions; band Berry curvature is not real-space magnetic hopfion topology | Cross-check against theoretical band geometry and optical helicity controls in a compatible planar candidate layer; separately validate any magnetic-state-specific contrast |
 
 
 ## Detailed Claims
@@ -798,3 +801,13 @@ graph TD
 **HELIOS relevance:** Examine helical-edge-tip STM as a *research measurement* for validating surface magnetic symmetry and spin-sensitive electronic contrast in suitable planar candidate material stacks. Maintain nonmagnetic tip and bias reversal as controls. `[PROPOSED]`
 **Does not support:** Direct hopfion imaging, measured HELIOS magnetic switching or electronic readout, bulk altermagnetic order throughout KV2Se2O, room-temperature sensing, or scalable on-chip instrumentation.
 **Failure/blocker notes:** Requires high-quality cleavable/sample surfaces and tip-dependent spin selectivity; separating bias reversal from electronic/structural contrast needs repeated nonmagnetic controls and spatial registration. Transfer to textured magnetic multilayers is untested.
+
+
+### Ultrafast Nonlinear Circular Dichroism as Electronic Berry Curvature Metrology
+**Claim level:** Demonstrated optical measurement in WSe2; proposed as a HELIOS diagnostic
+**Subsystem:** Optical pump–probe metrology, nonlinear circular dichroism, band Berry curvature, ultrafast light–matter coupling, 2D semiconductor interfaces
+**Source:** Nele Tornow, Paul Herrmann, Clemens Schneider, Ferdinand Evers, Jan Wilhelm and Giancarlo Soavi, *Nonlinear circular dichroism reveals the local Berry curvature*, *Nature Photonics* (13 October 2026), DOI: `10.1038/s41566-026-02025-8`; preprint arXiv:2604.13729.
+**Supported statement:** A circularly polarized 1,800 nm pump transiently breaks time-reversal symmetry by optically dressing the valleys of monolayer WSe2; a linearly polarized 1,460 nm probe generates helicity-resolved second-harmonic signals. Pump helicity controls the signal sign. With a theoretical relationship that is **directly proportional to local band Berry curvature at a single optical resonance** and extended carefully to multiple transitions, the model extracts **6.2 ± 1.4 Å²**, in agreement with band calculations. The source reports ultrafast pump–probe spectroscopy; the extracted curvature is electronic momentum-space quantum geometry, not a spatial field map. `[DEMONSTRATED]`
+**HELIOS relevance:** Evaluate the SHG circular dichroism protocol as an optical **metrology candidate** for band quantum geometry in compatible ultrathin materials used near the magnetic stack. Complement Hall and spin-sensitive STM evidence, but require separate tests linking the optical response to a device's magnetization or topological state. `[PROPOSED]`
+**Does not support:** Direct real-space skyrmion or hopfion imaging, spin-current switching, demonstrated magnetic optical readout in HELIOS or universal Berry curvature extraction independent of model and resonance.
+**Failure/blocker notes:** Non-resonant optical transitions, symmetry breaking, sample orientation, calibration and interference among multiple resonances may change the relation between dichroism and extracted curvature.

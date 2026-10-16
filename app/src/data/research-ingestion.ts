@@ -1639,6 +1639,35 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 65,
     },
   },
+  {
+    id: 'tornow-soavi-nonlinear-cd-berry-curvature-2026',
+    title: 'Nonlinear circular dichroism reveals the local Berry curvature',
+    source: 'Nele Tornow, Paul Herrmann, Clemens Schneider, Ferdinand Evers, Jan Wilhelm & Giancarlo Soavi (Nature Photonics 2026)',
+    url: 'https://doi.org/10.1038/s41566-026-02025-8',
+    publishedAt: '2026-10-13',
+    stage: 'established',
+    tags: [
+      'berry-curvature',
+      'electronic-quantum-geometry',
+      'second-harmonic-generation',
+      'nonlinear-circular-dichroism',
+      'pump-probe',
+      'wse2',
+      'time-reversal-symmetry',
+      'ultrafast-optical-metrology',
+    ],
+    summary:
+      'Two-colour pump-probe second-harmonic circular dichroism, interpreted through an analytical model under optical time-reversal symmetry breaking, yields local electronic band Berry curvature 6.2 +/- 1.4 Å² at an optical resonance in monolayer WSe2. The single-resonance proportionality and multi-resonance conditions limit extrapolation; no magnetic hopfion topology or HELIOS device was measured.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'tornow-soavi-nonlinear-cd-berry-curvature-2026',
+      year: 2026,
+      title: 'Ultrafast Optical Berry Curvature Metrology (Tornow et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 66,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);
