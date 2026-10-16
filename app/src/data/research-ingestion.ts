@@ -1592,6 +1592,25 @@ const seedResearchRecords: ResearchRecord[] = [
   {"id": "dinh-uote-chiral-afm-2026", "title": "A chiral superlattice route to spin-split topological antiferromagnetism", "source": "Thao Dinh, Mengke Liu, Jian-Xiang Qiu et al. (Nature 2026)", "url": "https://doi.org/10.1038/s41586-026-11073-7", "publishedAt": "2026-10-07", "stage": "established", "tags": ["uote", "antiferromagnet", "chiral-superlattice", "berry-curvature"], "summary": "Chiral superlattice order in collinear AFM UOTe produces spin splitting, Berry curvature and spin-polarized current; anomalous Hall angle ~0.14 occurs near 150 K. HELIOS: Investigate chiral structural modulation as a separate potential spin-transport route. Limitation: No room-temperature operation, magnetic soliton stabilization or complete HELIOS readout.", "evidenceLevel": "DEMONSTRATED", "publicUse": "timeline", "timeline": {"id": "dinh-uote-chiral-afm-2026", "year": 2026, "title": "UOTe chiral-superlattice AFM response", "tag": "DEMONSTRATED", "order": 61}},
   {"id": "xie-ouroworld-periodic-4dgs-2026", "title": "OuroWorld: Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs", "source": "You-Zhe Xie, Ting-Wei Chou et al. (arXiv:2610.12461 2026)", "url": "https://arxiv.org/abs/2610.12461", "publishedAt": "2026-10-08", "stage": "established", "tags": ["visualization", "4dgs", "periodic-animation", "non-physics"], "summary": "Fourier-series 4D Gaussian Splatting deformations generate seamless periodic scene animations in a graphics pipeline. HELIOS: Consider periodic animation components downstream of separately validated simulation outputs, without treating them as evidence. Limitation: Synthesized motion is not LLG dynamics, measured magnetic texture evolution or validated topological data.", "evidenceLevel": "DEMONSTRATED", "publicUse": "timeline", "timeline": {"id": "xie-ouroworld-periodic-4dgs-2026", "year": 2026, "title": "OuroWorld periodic 4DGS graphics", "tag": "DEMONSTRATED", "order": 62}},
   {"id": "zhang-crsbr-polariton-2026", "title": "Magnetic control of an exciton–polariton condensate in a van der Waals magnet", "source": "Heng Zhang, Niloufar Nilforoushan et al. (Nature Materials 2026)", "url": "https://doi.org/10.1038/s41563-026-02751-y", "publishedAt": "2026-10-08", "stage": "established", "tags": ["crsbr", "exciton-polariton", "magneto-optics", "magnon"], "summary": "CrSBr microwires in optical cavities exhibit magnetically tunable exciton–polariton condensation, with condensate-energy shifts up to 10.5 meV at 2 T. HELIOS: Explore a future magnon-to-optical sensing interface only after measuring coupling from an actual texture. Limitation: No hopfion-specific optical readout or room-temperature operating device demonstrated.", "evidenceLevel": "DEMONSTRATED", "publicUse": "timeline", "timeline": {"id": "zhang-crsbr-polariton-2026", "year": 2026, "title": "CrSBr magnetically tunable polariton condensate", "tag": "DEMONSTRATED", "order": 63}},
+  {
+    id: 'qiu-huang-perovskite-spin-cascade-2026',
+    title: 'Perovskite chiral multiple quantum wells with extended spin lifetime via efficient spin cascade',
+    source: 'Jian Qiu, Yuling Huang, Pui Ying Wong et al. (Nature Photonics 2026)',
+    url: 'https://doi.org/10.1038/s41566-026-02027-6',
+    publishedAt: '2026-10-15',
+    stage: 'established',
+    tags: ['perovskite', 'chiral-multiple-quantum-wells', 'spin-cascade', 'room-temperature-spin-coherence', 'ciss', 'spin-photon-interface'],
+    summary: 'Oriented chiral quantum wells create a spin-cascade mechanism with approximately 5 ns spin coherence at room temperature; the paper separately reports over 80% spin-dependent charge transport polarization. Translating this interface into a magnetic hopfion device is untested.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'qiu-huang-perovskite-spin-cascade-2026',
+      year: 2026,
+      title: 'Room-temperature Chiral Perovskite Spin Cascade (Qiu et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 64,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);

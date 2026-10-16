@@ -66,6 +66,7 @@ export const groups: EvidenceGroup[] = [
       { claim: "Chiral superlattice order in collinear AFM UOTe produces spin splitting, Berry curvature and spin-polarized current; anomalous Hall angle ~0.14 occurs near 150 K.", tag: 'DEMONSTRATED', source: "Thao Dinh, Mengke Liu, Jian-Xiang Qiu et al. (Nature)" },
       { claim: "Fourier-series 4D Gaussian Splatting deformations generate seamless periodic scene animations in a graphics pipeline.", tag: 'DEMONSTRATED', source: "You-Zhe Xie, Ting-Wei Chou et al. (arXiv:2610.12461)" },
       { claim: "CrSBr microwires in optical cavities exhibit magnetically tunable exciton–polariton condensation, with condensate-energy shifts up to 10.5 meV at 2 T.", tag: 'DEMONSTRATED', source: "Heng Zhang, Niloufar Nilforoushan et al. (Nature Materials)" },
+      { claim: 'Chiral perovskite multiple quantum wells achieve ~5 ns spin coherence at room temperature through spin cascading; the paper separately reports over 80% spin-dependent charge transport polarization.', tag: 'DEMONSTRATED', source: 'Qiu, Huang et al., Nature Photonics (2026)' },
     ],
   },
   {
@@ -102,6 +103,7 @@ export const groups: EvidenceGroup[] = [
       { claim: "Evaluate ultrathin BCN as peripheral/gating electronics for a future stacked device. No magnetism or hopfions in BCN; heterogeneous magnetic-stack integration is untested.", tag: 'PROPOSED', source: "HELIOS inference from Chien-Chih Tseng, Chang-Hsun Huang et al." },
       { claim: "Investigate chiral structural modulation as a separate potential spin-transport route. No room-temperature operation, magnetic soliton stabilization or complete HELIOS readout.", tag: 'PROPOSED', source: "HELIOS inference from Thao Dinh, Mengke Liu, Jian-Xiang Qiu et al." },
       { claim: "Explore a future magnon-to-optical sensing interface only after measuring coupling from an actual texture. No hopfion-specific optical readout or room-temperature operating device demonstrated.", tag: 'PROPOSED', source: "HELIOS inference from Heng Zhang, Niloufar Nilforoushan et al." },
+      { claim: 'Evaluate multi-well spin cascading as a chiral spin filtering or optical-polarization interface. Coupling to a HELIOS magnetic texture or readout path remains untested.', tag: 'PROPOSED', source: 'HELIOS hypothesis from Qiu et al. (2026)' },
     ],
   },
 ];

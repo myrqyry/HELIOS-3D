@@ -15,6 +15,7 @@ describe('source registry', () => {
       ['dinh-uote-chiral-afm-2026', 'https://doi.org/10.1038/s41586-026-11073-7'],
       ['xie-ouroworld-periodic-4dgs-2026', 'https://arxiv.org/abs/2610.12461'],
       ['zhang-crsbr-polariton-2026', 'https://doi.org/10.1038/s41563-026-02751-y'],
+      ['qiu-huang-perovskite-spin-cascade-2026', 'https://doi.org/10.1038/s41566-026-02027-6'],
     ];
 
     for (const [id, url] of expected) {

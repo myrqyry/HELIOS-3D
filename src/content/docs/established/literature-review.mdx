@@ -4,7 +4,7 @@ summary: "Interactive evidence mapping and literature analysis for HELIOS-3D."
 stage: established
 tags: ["DEMONSTRATED", "INFERRED", "PROPOSED"]
 figures: []
-updated: 2026-10-12
+updated: 2026-10-16
 ---
 import LiteratureTimeline from '../../../components/charts/LiteratureTimeline.tsx';
 import { ExpandableChunk, TermTooltip, MetricPopover } from '../../../components/ui';
@@ -838,6 +838,17 @@ Heng Zhang, Niloufar Nilforoushan et al., *Magnetic control of an exciton–pola
 
 </ExpandableChunk>
 
+<ExpandableChunk
+  title="Chiral Perovskite Quantum-Well Spin Cascade (Qiu & Huang et al., Nature Photonics 2026)"
+  summary="Room-temperature ~5 ns spin coherence in a coupled chiral multi-well structure."
+>
+Qiu, Huang et al., *Perovskite chiral multiple quantum wells with extended spin lifetime via efficient spin cascade*, *Nature Photonics* (15 October 2026), DOI: `10.1038/s41566-026-02027-6`, demonstrate oriented halide-perovskite chiral multiple quantum wells whose varying well widths yield consecutive intermediate spin-polarization states. Reported spin coherence extends to **~5 ns at room temperature**. The same work reports average circular dichroism dissymmetry **1.5 x 10^-2**, circularly polarized luminescence **|g_lum| = 1.4 x 10^-2**, and **>80% spin-dependent charge transport polarization**. `[DEMONSTRATED]`
+
+**HELIOS application:** A new materials route to research spin cascading, filtering and chiroptical state conversion, potentially complementary to graphene proximity filters and CrSBr-based optical readout studies. Coupling to HELIOS magnetization modes and practical stack integration are *not* established. `[PROPOSED]`
+
+**Boundary:** This does not demonstrate a hopfion device, magnetic-state switching or room-temperature >80% polarization in a HELIOS-specific readout path.
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -1011,6 +1022,9 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: Chiral Perovskite Multi-Well Spin Cascade
+- **Qiu, Huang et al. 2026 (Nature Photonics):** Consecutive polarization states in chiral perovskite quantum wells yield ~5 ns room-temperature spin coherence; the paper separately reports >80% spin-dependent transport polarization. HELIOS-specific integration is proposed, not demonstrated.
 
 ### Evidence Lane: 2026 Interface, Electronics and Graphics Studies
 - **Lin et al.** — graphene/hBN spin-transport measurements; room-temperature signal reversal is distinct from cryogenic peak polarization.
