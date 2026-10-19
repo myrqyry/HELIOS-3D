@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getSourceVerificationSummary, sourceRegistry } from './source-registry';
+import { researchRecords } from './research-ingestion';
 
 describe('source registry', () => {
   it('tracks every research record and the external ConfSeq source', () => {
@@ -19,6 +20,7 @@ describe('source registry', () => {
       ['wang-yu-helical-edge-altermagnet-stm-2026', 'https://doi.org/10.1038/s41586-026-11257-1'],
       ['tornow-soavi-nonlinear-cd-berry-curvature-2026', 'https://doi.org/10.1038/s41566-026-02025-8'],
       ['yama-wu-gap-diamond-siv-spin-photon-2026', 'https://doi.org/10.1364/OPTICAQ.607235'],
+      ['prabhu-dixit-forbidden-quantum-harmonics-2026', 'https://doi.org/10.1103/v886-ypf7'],
     ];
 
     for (const [id, url] of expected) {
@@ -26,6 +28,13 @@ describe('source registry', () => {
       expect(source?.url).toBe(url);
       expect(source?.status).toBe('accessible');
     }
+  });
+
+  it('does not promote modeled forbidden graphene harmonics to experimental evidence', () => {
+    const record = researchRecords.find((item) => item.id === 'prabhu-dixit-forbidden-quantum-harmonics-2026');
+    expect(record?.evidenceLevel).toBe('INFERRED');
+    expect(record?.timeline?.tag).toBe('INFERRED');
+    expect(record?.summary).toContain('theoretical');
   });
 
   it('does not report an incomplete registry as fully verified', () => {

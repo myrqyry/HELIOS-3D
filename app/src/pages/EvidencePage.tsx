@@ -79,6 +79,7 @@ export const groups: EvidenceGroup[] = [
     sourceHref: '/sources',
     rows: [
       { claim: 'A planar-first, electrically read multilayer stack is the minimum credible validation path.', tag: 'INFERRED', source: 'Current demonstrator memo' },
+      { claim: 'Theoretical graphene HHG model predicts that squeezed counterrotating ω/2ω light activates classically forbidden 3n harmonics with helicity-sensitive and super-Poissonian g² photon-correlation signatures; no experiment has validated the prediction.', tag: 'INFERRED', source: 'Prabhu & Dixit, Physical Review B (2026; theory)' },
       { claim: 'TOHE could provide a measurable experimental readout channel for a hopfion’s transverse orbital response.', tag: 'INFERRED', source: 'Literature-to-experiment mapping' },
       { claim: 'Programmable slow-light PICs enable real-time control of optical signal speed and shape on silicon nitride.', tag: 'INFERRED', source: 'Park et al.' },
       { claim: 'Analytical Vlasov kinetic coarse-graining and loss-cone phase-space filtering in expanding magnetic fields provide a baseline framework for BRC reservoir node state distributions and magnonic transport in tapered 3D spintronic scaffolds.', tag: 'INFERRED', source: 'Luca Barbieri, Pascal Démoulin, and Daniel Verscharen (arXiv:2607.21313, 2026)' },
@@ -110,6 +111,7 @@ export const groups: EvidenceGroup[] = [
       { claim: 'Evaluate helical-edge spin-sensitive STM as a validation method for candidate planar HELIOS magnetic films; no hopfion-specific detection or practical device readout was shown.', tag: 'PROPOSED', source: 'HELIOS measurement hypothesis from Wang et al. (2026)' },
       { claim: 'Assess nonlinear optical circular dichroism as a diagnostic for band Berry curvature in compatible HELIOS candidate thin films; magnetic hopfion topology and working readout are not established by this optical experiment.', tag: 'PROPOSED', source: 'HELIOS optical-metrology hypothesis from Tornow et al. (2026)' },
       { claim: 'Evaluate GaP-on-diamond SiV cavities as a separate cryogenic spin–photon interface benchmark; applying them to a HELIOS magnetic-texture reader or monolithic optical bus would require new experiments.', tag: 'PROPOSED', source: 'HELIOS interface hypothesis from Yama et al. (2026)' },
+      { claim: 'Explore whether deliberately squeezed optical driving could make forbidden-harmonic signatures useful in a dedicated HELIOS-adjacent quantum optical sensor; this is not magnetic noise harvesting or hopfion sensing.', tag: 'PROPOSED', source: 'HELIOS extrapolation from Prabhu & Dixit (2026)' },
     ],
   },
 ];

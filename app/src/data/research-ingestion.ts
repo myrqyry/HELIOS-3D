@@ -1697,6 +1697,36 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 67,
     },
   },
+  {
+    id: 'prabhu-dixit-forbidden-quantum-harmonics-2026',
+    title: 'Sensing quantum fluctuations via forbidden harmonics in quantum materials',
+    source: 'Kartik Prabhu & Gopal Dixit (Physical Review B 114, L140301, 2026; theoretical modeling)',
+    url: 'https://doi.org/10.1103/v886-ypf7',
+    publishedAt: '2026-09-01',
+    stage: 'established',
+    tags: [
+      'theoretical-prediction',
+      'quantum-optical-fluctuations',
+      'squeezed-light',
+      'graphene',
+      'bicircular-drive',
+      'forbidden-harmonics',
+      'high-harmonic-generation',
+      'helicity-resolved-spectroscopy',
+      'photon-correlation-g2',
+    ],
+    summary:
+      'Theoretical graphene modeling predicts that squeezing-induced fluctuations in a counterrotating omega/2omega quantum drive break the classical dynamical selection rule, activate otherwise forbidden 3n harmonics, and imprint input squeezing on emission helicities and enhanced super-Poissonian second-order intensity correlations. The reported evidence is theoretical, not an experimental graphene demonstration or a verified HELIOS magnetic-reservoir readout.',
+    evidenceLevel: 'INFERRED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'prabhu-dixit-forbidden-quantum-harmonics-2026',
+      year: 2026,
+      title: 'Predicted Quantum-Fluctuation-Activated Graphene Harmonics (Prabhu & Dixit 2026)',
+      tag: 'INFERRED',
+      order: 68,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);
