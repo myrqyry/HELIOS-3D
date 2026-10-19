@@ -69,6 +69,7 @@ export const groups: EvidenceGroup[] = [
       { claim: 'Chiral perovskite multiple quantum wells achieve ~5 ns spin coherence at room temperature through spin cascading; the paper separately reports over 80% spin-dependent charge transport polarization.', tag: 'DEMONSTRATED', source: 'Qiu, Huang et al., Nature Photonics (2026)' },
       { claim: 'An alpha-Bi4Br4 helical-edge STM probe resolves atomic-scale spin-sensitive signals and bias-reversing d-wave quasiparticle interference, supporting surface altermagnetic order in KV2Se2O.', tag: 'DEMONSTRATED', source: 'Wang, Yu et al., Nature (2026)' },
       { claim: 'Ultrafast second-harmonic circular dichroism of monolayer WSe₂ allows model-based extraction of resonant electronic Berry curvature (6.2 ± 1.4 Å²) under optically broken time-reversal symmetry.', tag: 'DEMONSTRATED', source: 'Tornow, Herrmann et al., Nature Photonics (2026)' },
+      { claim: 'Stamp-transferred GaP-on-diamond devices achieved 99.5% nanophotonic cavity fabrication yield across more than 600 cavities; at 4 K, SiV centers reached C>1 cooperativity, T1>0.4 ms, and single-shot optical electron-spin readout.', tag: 'DEMONSTRATED', source: 'Yama, Wu, Hatami & Fu, Optica Quantum (2026)' },
     ],
   },
   {
@@ -108,6 +109,7 @@ export const groups: EvidenceGroup[] = [
       { claim: 'Evaluate multi-well spin cascading as a chiral spin filtering or optical-polarization interface. Coupling to a HELIOS magnetic texture or readout path remains untested.', tag: 'PROPOSED', source: 'HELIOS hypothesis from Qiu et al. (2026)' },
       { claim: 'Evaluate helical-edge spin-sensitive STM as a validation method for candidate planar HELIOS magnetic films; no hopfion-specific detection or practical device readout was shown.', tag: 'PROPOSED', source: 'HELIOS measurement hypothesis from Wang et al. (2026)' },
       { claim: 'Assess nonlinear optical circular dichroism as a diagnostic for band Berry curvature in compatible HELIOS candidate thin films; magnetic hopfion topology and working readout are not established by this optical experiment.', tag: 'PROPOSED', source: 'HELIOS optical-metrology hypothesis from Tornow et al. (2026)' },
+      { claim: 'Evaluate GaP-on-diamond SiV cavities as a separate cryogenic spin–photon interface benchmark; applying them to a HELIOS magnetic-texture reader or monolithic optical bus would require new experiments.', tag: 'PROPOSED', source: 'HELIOS interface hypothesis from Yama et al. (2026)' },
     ],
   },
 ];

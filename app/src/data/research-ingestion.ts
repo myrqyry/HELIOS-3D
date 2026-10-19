@@ -1668,6 +1668,35 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 66,
     },
   },
+  {
+    id: 'yama-wu-gap-diamond-siv-spin-photon-2026',
+    title: 'Efficient spin-photon interactions in a scalable nanophotonic platform',
+    source: 'Nicholas S. Yama, Chun-Chi Wu, Fariba Hatami & Kai-Mei C. Fu (Optica Quantum 2026)',
+    url: 'https://doi.org/10.1364/OPTICAQ.607235',
+    publishedAt: '2026-10-15',
+    stage: 'established',
+    tags: [
+      'gap-on-diamond',
+      'silicon-vacancy',
+      'spin-photon-coupling',
+      'high-cooperativity',
+      'single-shot-spin-readout',
+      'nanophotonic-cavity',
+      'stamp-transfer',
+      'cryogenic-spin-interface',
+    ],
+    summary:
+      'A planar, stamp-transferred GaP-on-unetched-diamond platform fabricates >600 nanophotonic cavities at 99.5% yield, with measured SiV spin-photon cooperativity C>1 and single-shot electron-spin readout supported by spin relaxation T1>0.4 ms at 4 K. These cavity and defect results are not a yield benchmark for functioning qubit-network nodes; inter-device entanglement, on-chip nonlinear photonic functions, room-temperature operation, and magnetic hopfion readout remain untested.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'yama-wu-gap-diamond-siv-spin-photon-2026',
+      year: 2026,
+      title: 'GaP-on-Diamond SiV Spin–Photon Interface (Yama et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 67,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);

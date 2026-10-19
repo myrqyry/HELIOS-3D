@@ -4,7 +4,7 @@ summary: "Interactive evidence mapping and literature analysis for HELIOS-3D."
 stage: established
 tags: ["DEMONSTRATED", "INFERRED", "PROPOSED"]
 figures: []
-updated: 2026-10-16
+updated: 2026-10-19
 ---
 import LiteratureTimeline from '../../../components/charts/LiteratureTimeline.tsx';
 import { ExpandableChunk, TermTooltip, MetricPopover } from '../../../components/ui';
@@ -875,6 +875,19 @@ Tornow, Herrmann, Schneider, Evers, Wilhelm and Soavi, *Nonlinear circular dichr
 **Evidence boundary:** Momentum-space electronic Berry curvature is not the same observable as real-space magnetic skyrmion/hopfion charge. No hopfion generation, control or readout was demonstrated.
 </ExpandableChunk>
 
+<ExpandableChunk
+  title="GaP-on-Diamond Nanophotonics for SiV Spin–Photon Readout (Yama et al., Optica Quantum 2026)"
+  summary="99.5% fabrication yield on >600 cavities; C>1 single-shot SiV electron-spin readout at 4 K."
+>
+Yama, Wu, Hatami and Fu, *Efficient spin-photon interactions in a scalable nanophotonic platform*, *Optica Quantum* (15 October 2026), DOI: `10.1364/OPTICAQ.607235`, fabricated gallium-phosphide (GaP) nanophotonic cavities via electron-beam lithography and stamp-transferred them onto an **unetched diamond** substrate hosting near-surface silicon-vacancy (SiV) defects. The platform separates the emitter-host material from the patterned photonic material. Among **more than 600 cavities**, fabrication yield was **99.5%**, which is specifically a *cavity yield*, not a measured yield of viable quantum-network nodes. `[DEMONSTRATED]`
+
+In the characterized SiV devices, **spin–photon cooperativity C>1** and **spin relaxation T1>0.4 ms at 4 K** enabled spectrally resolved, single-shot optical SiV electron-spin readout. The paper demonstrates this component of a quantum-network interface, *not* an entangled multi-node network. GaP's nonlinear photonic capabilities are attractive for future routing and frequency conversion, but active conversion/modulation on this integrated chip is not demonstrated here. `[DEMONSTRATED]`
+
+**HELIOS application:** Hybrid integration is an instructive *fabrication mechanism* and SiV cavities are a cryogenic optical spin-readout benchmark for future comparison with hBN vacancy and silicon T-center routes. No magnetic hopfion/skyrmion sensing or interface with a HELIOS magnetic stack has been shown. `[PROPOSED]`
+
+**Critical boundary:** 4 K is not room temperature; T1 is a spin-relaxation time, not T2 coherence; 99.5% cavity transfer/fabrication yield does not establish reliable qubit operation across an array.
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -1048,6 +1061,9 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: Hybrid Color-Center Spin–Photon Nanophotonics
+- **Yama, Wu, Hatami & Fu 2026 (Optica Quantum):** Stamp-transferred GaP cavities on unetched diamond yielded >600 cavities at 99.5% fabrication yield; selected SiV devices achieved C>1 and single-shot spin readout at 4 K. Neither room-temperature hopfion readout nor entangled network nodes were demonstrated.
 
 ### Evidence Lane: Ultrafast Nonlinear Optical Berry Curvature Metrology
 - **Tornow et al. 2026 (Nature Photonics):** Pump–probe SH-CD in monolayer WSe2 yields 6.2 ± 1.4 Å² local band Berry curvature under resonance and optical time-reversal-symmetry breaking assumptions. HELIOS-specific spin-texture sensing remains untested.

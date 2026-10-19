@@ -18,6 +18,7 @@ describe('source registry', () => {
       ['qiu-huang-perovskite-spin-cascade-2026', 'https://doi.org/10.1038/s41566-026-02027-6'],
       ['wang-yu-helical-edge-altermagnet-stm-2026', 'https://doi.org/10.1038/s41586-026-11257-1'],
       ['tornow-soavi-nonlinear-cd-berry-curvature-2026', 'https://doi.org/10.1038/s41566-026-02025-8'],
+      ['yama-wu-gap-diamond-siv-spin-photon-2026', 'https://doi.org/10.1364/OPTICAQ.607235'],
     ];
 
     for (const [id, url] of expected) {

@@ -4,7 +4,7 @@ summary: "This file tracks the highest-impact HELIOS-3D claims, where they appea
 stage: current
 tags: []
 figures: []
-updated: 2026-10-16
+updated: 2026-10-19
 ---
 import ClaimsTable from '../../../components/ClaimsTable';
 
@@ -83,6 +83,7 @@ graph TD
         L58["Room-temperature chiral quantum wells<br>spin cascade (Qiu et al. 2026)"]:::lit
         L59["Helical-Edge STM of Surface d-Wave<br>Altermagnetism (Wang et al. 2026)"]:::lit
         L60["Ultrafast SHG Circular Dichroism<br>Berry Curvature (Tornow et al. 2026)"]:::lit
+        L61["GaP-on-Diamond SiV Spin–Photon<br>Single-Shot Readout (Yama et al. 2026)"]:::lit
     end
 
     subgraph Simulation_Validation ["Lane 2: Simulation Validation (Executable Templates)"]
@@ -225,6 +226,8 @@ graph TD
 | Helical-edge-mode STM tips based on alpha-Bi4Br4 reveal atomic-scale spin-sensitive imaging and bias-reversing scattering anisotropy; real- and momentum-space observations support d-wave altermagnetism at the KV2Se2O surface | `literature-review.mdx` | Wang, Yu, Cheng, Xiao et al., Nature (2026); DOI: `10.1038/s41586-026-11257-1` | Altermagnet metrology, spin-sensitive STM, quasiparticle interference | Surface-specific result; cannot infer bulk order, room-temperature operation, device-scale readout, or hopfion detection | Reproduce bias-reversal and nonmagnetic-tip controls on candidate planar magnetic films; separately demonstrate magnetic-texture specificity before considering HELIOS readout |
 
 | Two-colour second-harmonic circular dichroism of monolayer WSe2 estimates local electronic Berry curvature of 6.2 ± 1.4 Å² using a resonance-specific analytical model under optical time-reversal-symmetry breaking | `literature-review.mdx` | Tornow et al., Nature Photonics (2026); DOI: `10.1038/s41566-026-02025-8` | Ultrafast optical quantum-geometry metrology | Proportionality is derived for a single optical resonance, with caveats for multiple transitions; band Berry curvature is not real-space magnetic hopfion topology | Cross-check against theoretical band geometry and optical helicity controls in a compatible planar candidate layer; separately validate any magnetic-state-specific contrast |
+
+| Planar GaP-on-unetched-diamond nanophotonic integration fabricated >600 cavities at 99.5% cavity yield and demonstrated SiV spin–photon cooperativity C>1, T1>0.4 ms and single-shot spin readout at 4 K | `literature-review.mdx`, `alternative-materials-and-methods.mdx` | Yama, Wu, Hatami & Fu, Optica Quantum (2026); DOI: `10.1364/OPTICAQ.607235` | Cryogenic SiV spin–photon coupling, optical readout and hybrid cavity transfer | Cavity fabrication yield is not functioning-qubit yield; single-shot readout is 4 K only; multi-qubit entanglement and integrated frequency conversion not shown; no hopfion sensing | Benchmark C, spin-state optical contrast, T1, reproducibility, alignment and transfer losses at device temperature; separately demonstrate coupling to an actual magnetic texture before suggesting HELIOS readout |
 
 
 ## Detailed Claims
@@ -811,3 +814,13 @@ graph TD
 **HELIOS relevance:** Evaluate the SHG circular dichroism protocol as an optical **metrology candidate** for band quantum geometry in compatible ultrathin materials used near the magnetic stack. Complement Hall and spin-sensitive STM evidence, but require separate tests linking the optical response to a device's magnetization or topological state. `[PROPOSED]`
 **Does not support:** Direct real-space skyrmion or hopfion imaging, spin-current switching, demonstrated magnetic optical readout in HELIOS or universal Berry curvature extraction independent of model and resonance.
 **Failure/blocker notes:** Non-resonant optical transitions, symmetry breaking, sample orientation, calibration and interference among multiple resonances may change the relation between dichroism and extracted curvature.
+
+
+### High-Cooperativity Hybrid GaP-on-Diamond SiV Spin–Photon Interface
+**Claim level:** Demonstrated hybrid-cavity fabrication and cryogenic individual SiV spin readout; HELIOS integration proposed
+**Subsystem:** Color-center spin–photon coupling, silicon-vacancy diamond defects, GaP nanophotonics, hybrid transfer, optical sensing
+**Source:** Nicholas S. Yama, Chun-Chi Wu, Fariba Hatami and Kai-Mei C. Fu, *Efficient spin-photon interactions in a scalable nanophotonic platform*, *Optica Quantum* (15 October 2026), DOI: `10.1364/OPTICAQ.607235`.
+**Supported statement:** Electron-beam-defined GaP nanophotonic cavities are stamp-transferred onto unetched diamond hosting near-surface SiV centers. More than 600 cavities were fabricated at **99.5% cavity yield**, while selected devices exhibit high cooperativity **C>1**, spin relaxation **T1>0.4 ms at 4 K**, spin-state-dependent spectral signatures, and **single-shot optical SiV electron-spin readout**. The spin-relaxation time T1 is not the coherence time T2. `[DEMONSTRATED]`
+**HELIOS relevance:** A separate, cryogenic, physically validated optical spin-readout and hybrid-stacking **reference**, complementary to the current planar electrical demonstrator and hBN/T-center optical candidates. A future coupling between a HELIOS magnetic texture and a quantum emitter must be established experimentally, not inferred from SiV qubit readout. `[PROPOSED]`
+**Does not support:** Room-temperature spin readout, individual hopfion identification, functioning quantum-network node yield of 99.5%, integrated GaP modulators or frequency converters, entanglement between on-chip SiV qubits, or validated 3D magnetic coating.
+**Failure/blocker notes:** Cryogenic apparatus, optical bandwidth and cavity–defect detuning, statistical distribution of actual C values, qubit-placement yield, proximity coupling and magnetic field compatibility remain integration constraints. Do not replace the existing hBN versus NV comparison on this evidence alone.
