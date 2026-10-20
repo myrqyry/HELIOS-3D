@@ -927,6 +927,19 @@ Duffy, Tu, Chen, Zhang et al., *Evidence for spin-fluctuation-mediated supercond
 **Reproducibility:** The paper offers experiment/model data and code at DOI `10.34973/x0sx-6q62`. The two combinatorial-film datasets require special attention to their stated inter-film resistivity normalization when comparing absolute values.
 </ExpandableChunk>
 
+<ExpandableChunk
+  title="Superconducting Neural Chip Processes Fusion Plasma Streams (Brookhaven/Great Sky, 2026)"
+  summary="Institutional report: 1 MSa/s plasma data replay, anomaly and disruption tasks, simulated TORAX sawtooth prediction; peer-reviewed paper pending."
+>
+Charity Plata, Brookhaven National Laboratory, *First-of-a-Kind Super Intelligence Chips Successfully Analyze Fusion Plasmas* (19 October 2026), https://www.bnl.gov/newsroom/news.php?a=123222, reports a superconducting neural-network chip manufactured by **Great Sky** and exercised with Brookhaven, PPPL and DIII-D collaborators. The announcement describes **three laboratory tests**: anomaly classification and disruption prediction on **previously acquired DIII-D tokamak measurements** with data sampled at **1 million samples/second**, and onset prediction for sawtooth instabilities from **TORAX-generated simulated plasma data**. `[DEMONSTRATED — institutional lab report]`
+
+**The headline is not the benchmark:** The rate is **input signal samples/s**, not one million full plasma simulations per second. It establishes nominal input spacing (~1 µs) **not end-to-end model latency**; no full table of detector accuracy, model topology, energy consumption including cryogenic cooling, comparator baselines, jitter or throughput under deployed reactor feedback is provided. DIII-D onsite use and a 10x larger neural network are **future plans for 2027**, not already deployed. Brookhaven states **a technical paper is being prepared**, so this is not yet peer-reviewed research in the supplied sources.
+
+**HELIOS-3D application:** A compelling *system design reference* for hardware-accelerated stream classification and disruption warnings from a fast physical process, conceptually neighboring HELIOS Brownian Reservoir Computing (BRC) and edge spin-state classification. Proposed comparative testing should record input rate, decision latency, false-positive/false-negative rates, and total wall-plug system power against CPU, GPU and FPGA baselines. **Do not infer magnetic hardware compatibility, superconducting efficiency or quantitative HELIOS performance from this release.** `[PROPOSED — architecture transfer]`
+
+**Follow-up research:** Track the as-yet unpublished detailed technical paper and the proposed 2027 DIII-D trials. A secondary news summary is available at https://interestingengineering.com/energy/us-smart-chip-studies-million-plasma-per-sec.
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -1100,6 +1113,9 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: Reported Superconducting Neuromorphic Plasma-Stream Inference
+- **Brookhaven/Great Sky 2026 (institutional announcement):** Laboratory superconducting-neural-chip processing of DIII-D experimental samples acquired at 1 MSa/s (anomaly/disruption tasks), and TORAX-generated simulated plasma data (sawtooth instability task); technical article and 2027 deployment pending. No million full simulations/s, latency/energy comparison or HELIOS-specific result is established.
 
 ### Evidence Lane: Magnetotransport-Constrained Spin-Fluctuation Pairing
 - **Duffy, Tu et al. 2026 (Nature Physics):** Doping-resolved LCCO orbital MR and d.c. transport yield AFM-hotspot anisotropic scattering that tracks Tc; the spin-fluctuation pairing mechanism is model-supported rather than directly visualized. Transfer to HELIOS is methodological, not material-specific.

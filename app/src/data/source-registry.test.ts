@@ -23,6 +23,7 @@ describe('source registry', () => {
       ['prabhu-dixit-forbidden-quantum-harmonics-2026', 'https://doi.org/10.1103/v886-ypf7'],
       ['coelho-zhao-lc-skyrmion-hall-2026', 'https://doi.org/10.1038/s41567-026-03379-0'],
       ['duffy-tu-spin-fluctuation-pairing-lcco-2026', 'https://doi.org/10.1038/s41567-026-03454-6'],
+      ['bnl-great-sky-superconducting-neural-plasma-2026', 'https://www.bnl.gov/newsroom/news.php?a=123222'],
     ];
 
     for (const [id, url] of expected) {
@@ -52,6 +53,15 @@ describe('source registry', () => {
     expect(record?.tags).toContain('model-supported-mechanism');
     expect(record?.summary).toContain('does not directly observe');
     expect(record?.summary).toContain('No HELIOS skyrmion');
+  });
+
+  it('keeps the million-per-second superconducting chip claim scoped to input samples', () => {
+    const record = researchRecords.find((item) => item.id === 'bnl-great-sky-superconducting-neural-plasma-2026');
+    expect(record?.stage).toBe('current');
+    expect(record?.evidenceLevel).toBe('DEMONSTRATED');
+    expect(record?.tags).toContain('technical-paper-pending');
+    expect(record?.summary).toContain('One million input samples per second is NOT a million complete plasma simulations per second');
+    expect(record?.summary).toContain('not demonstrated');
   });
 
   it('does not report an incomplete registry as fully verified', () => {

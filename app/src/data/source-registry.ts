@@ -82,6 +82,7 @@ const accessibleRecordIds = new Set([
   'prabhu-dixit-forbidden-quantum-harmonics-2026',
   'coelho-zhao-lc-skyrmion-hall-2026',
   'duffy-tu-spin-fluctuation-pairing-lcco-2026',
+  'bnl-great-sky-superconducting-neural-plasma-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {

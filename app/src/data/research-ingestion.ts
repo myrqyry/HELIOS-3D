@@ -1789,6 +1789,40 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 70,
     },
   },
+  {
+    id: 'bnl-great-sky-superconducting-neural-plasma-2026',
+    title: 'First-of-a-Kind Super Intelligence Chips Successfully Analyze Fusion Plasmas',
+    source: 'Brookhaven National Laboratory, Charity Plata (institutional newsroom release, 19 October 2026; technical paper pending)',
+    url: 'https://www.bnl.gov/newsroom/news.php?a=123222',
+    publishedAt: '2026-10-19',
+    stage: 'current',
+    tags: [
+      'institutional-press-release',
+      'technical-paper-pending',
+      'superconducting-neural-network',
+      'superconducting-neuromorphic-hardware',
+      'brookhaven-national-laboratory',
+      'great-sky',
+      'diii-d',
+      'torax',
+      'tokamak-data-streaming',
+      'plasma-anomaly-classification',
+      'disruption-prediction',
+      'sawtooth-instability',
+      'real-time-control-candidate',
+    ],
+    summary:
+      'According to an October 2026 Brookhaven institutional announcement (technical paper not yet released), a Great Sky superconducting neural network chip kept pace with replayed DIII-D plasma data sampled at one million samples per second while performing anomaly classification and disruption prediction, and analyzed separately simulated TORAX data for sawtooth onset prediction. One million input samples per second is NOT a million complete plasma simulations per second, a measured 1-microsecond end-to-end inference latency, a measured accuracy/energy advantage, or real-time in-tokamak closed-loop control. A tenfold larger neural chip and onsite DIII-D trials were plans for 2027, not demonstrated.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'bnl-great-sky-superconducting-neural-plasma-2026',
+      year: 2026,
+      title: 'BNL/Great Sky Superconducting Neuromorphic Plasma Stream Demo (2026)',
+      tag: 'DEMONSTRATED',
+      order: 71,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);
