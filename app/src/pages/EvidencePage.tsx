@@ -70,6 +70,7 @@ export const groups: EvidenceGroup[] = [
       { claim: 'An alpha-Bi4Br4 helical-edge STM probe resolves atomic-scale spin-sensitive signals and bias-reversing d-wave quasiparticle interference, supporting surface altermagnetic order in KV2Se2O.', tag: 'DEMONSTRATED', source: 'Wang, Yu et al., Nature (2026)' },
       { claim: 'Ultrafast second-harmonic circular dichroism of monolayer WSe₂ allows model-based extraction of resonant electronic Berry curvature (6.2 ± 1.4 Å²) under optically broken time-reversal symmetry.', tag: 'DEMONSTRATED', source: 'Tornow, Herrmann et al., Nature Photonics (2026)' },
       { claim: 'Stamp-transferred GaP-on-diamond devices achieved 99.5% nanophotonic cavity fabrication yield across more than 600 cavities; at 4 K, SiV centers reached C>1 cooperativity, T1>0.4 ms, and single-shot optical electron-spin readout.', tag: 'DEMONSTRATED', source: 'Yama, Wu, Hatami & Fu, Optica Quantum (2026)' },
+      { claim: 'In chiral liquid crystals, torons and skyrmion tubes undergo shear-driven transverse drift distinct from passive tracer motion; experiments and numerical simulations establish a soft-matter skyrmion Hall analogue.', tag: 'DEMONSTRATED', source: 'Coelho, Zhao et al., Nature Physics (2026; liquid crystals)' },
     ],
   },
   {
@@ -111,6 +112,7 @@ export const groups: EvidenceGroup[] = [
       { claim: 'Evaluate helical-edge spin-sensitive STM as a validation method for candidate planar HELIOS magnetic films; no hopfion-specific detection or practical device readout was shown.', tag: 'PROPOSED', source: 'HELIOS measurement hypothesis from Wang et al. (2026)' },
       { claim: 'Assess nonlinear optical circular dichroism as a diagnostic for band Berry curvature in compatible HELIOS candidate thin films; magnetic hopfion topology and working readout are not established by this optical experiment.', tag: 'PROPOSED', source: 'HELIOS optical-metrology hypothesis from Tornow et al. (2026)' },
       { claim: 'Evaluate GaP-on-diamond SiV cavities as a separate cryogenic spin–photon interface benchmark; applying them to a HELIOS magnetic-texture reader or monolithic optical bus would require new experiments.', tag: 'PROPOSED', source: 'HELIOS interface hypothesis from Yama et al. (2026)' },
+      { claim: 'Use liquid-crystal shear-driven soliton motion and its Thiele-type vorticity dependence as a cross-domain check for confining-boundary and transport model assumptions, not as demonstrated magnetic hopfion dynamics.', tag: 'PROPOSED', source: 'HELIOS analogue hypothesis from Coelho et al. (2026)' },
       { claim: 'Explore whether deliberately squeezed optical driving could make forbidden-harmonic signatures useful in a dedicated HELIOS-adjacent quantum optical sensor; this is not magnetic noise harvesting or hopfion sensing.', tag: 'PROPOSED', source: 'HELIOS extrapolation from Prabhu & Dixit (2026)' },
     ],
   },

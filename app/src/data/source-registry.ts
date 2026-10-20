@@ -80,6 +80,7 @@ const accessibleRecordIds = new Set([
   'tornow-soavi-nonlinear-cd-berry-curvature-2026',
   'yama-wu-gap-diamond-siv-spin-photon-2026',
   'prabhu-dixit-forbidden-quantum-harmonics-2026',
+  'coelho-zhao-lc-skyrmion-hall-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {

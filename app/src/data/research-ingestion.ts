@@ -1727,6 +1727,38 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 68,
     },
   },
+  {
+    id: 'coelho-zhao-lc-skyrmion-hall-2026',
+    title: 'A liquid-crystal analogue of the skyrmion Hall effect',
+    source: 'Rodrigo C. V. Coelho, Hanqing Zhao, Guilherme N. C. Amaral, Ivan I. Smalyukh, Margarida M. Telo da Gama & Mykola Tasinkevych (Nature Physics 2026)',
+    url: 'https://doi.org/10.1038/s41567-026-03379-0',
+    publishedAt: '2026-10-19',
+    stage: 'established',
+    tags: [
+      'topological-solitons',
+      'liquid-crystals',
+      'torons',
+      'skyrmion-tubes',
+      'skyrmion-hall-analogue',
+      'shear-flow',
+      'vorticity',
+      'thiele-equation',
+      'boundary-conditions',
+      'microfluidics',
+      'cross-domain-validation',
+    ],
+    summary:
+      'Experiments, simulations and theory establish shear-driven transverse motion of torons and skyrmion tubes in chiral liquid crystals. Tracer-particle controls and numerical calculations show soliton drift is much stronger than the weak transverse fluid mass flow, and simulations can produce opposite drift and mass-current directions. A liquid-crystal Thiele-type model identifies flow vorticity and anchoring boundaries as important; theoretical transverse mass flow scales cubically with shear rate. This is an analogue, not evidence of electrically driven magnetic hopfion transport or readout.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'coelho-zhao-lc-skyrmion-hall-2026',
+      year: 2026,
+      title: 'Shear-Driven Liquid-Crystal Skyrmion Hall Analogue (Coelho et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 69,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);

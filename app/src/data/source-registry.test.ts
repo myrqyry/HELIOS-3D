@@ -21,6 +21,7 @@ describe('source registry', () => {
       ['tornow-soavi-nonlinear-cd-berry-curvature-2026', 'https://doi.org/10.1038/s41566-026-02025-8'],
       ['yama-wu-gap-diamond-siv-spin-photon-2026', 'https://doi.org/10.1364/OPTICAQ.607235'],
       ['prabhu-dixit-forbidden-quantum-harmonics-2026', 'https://doi.org/10.1103/v886-ypf7'],
+      ['coelho-zhao-lc-skyrmion-hall-2026', 'https://doi.org/10.1038/s41567-026-03379-0'],
     ];
 
     for (const [id, url] of expected) {
@@ -35,6 +36,13 @@ describe('source registry', () => {
     expect(record?.evidenceLevel).toBe('INFERRED');
     expect(record?.timeline?.tag).toBe('INFERRED');
     expect(record?.summary).toContain('theoretical');
+  });
+
+  it('keeps the liquid-crystal Hall result distinct from magnetic texture transport', () => {
+    const record = researchRecords.find((item) => item.id === 'coelho-zhao-lc-skyrmion-hall-2026');
+    expect(record?.evidenceLevel).toBe('DEMONSTRATED');
+    expect(record?.tags).toContain('liquid-crystals');
+    expect(record?.summary).toContain('not evidence of electrically driven magnetic hopfion transport');
   });
 
   it('does not report an incomplete registry as fully verified', () => {
