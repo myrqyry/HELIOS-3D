@@ -22,6 +22,7 @@ describe('source registry', () => {
       ['yama-wu-gap-diamond-siv-spin-photon-2026', 'https://doi.org/10.1364/OPTICAQ.607235'],
       ['prabhu-dixit-forbidden-quantum-harmonics-2026', 'https://doi.org/10.1103/v886-ypf7'],
       ['coelho-zhao-lc-skyrmion-hall-2026', 'https://doi.org/10.1038/s41567-026-03379-0'],
+      ['duffy-tu-spin-fluctuation-pairing-lcco-2026', 'https://doi.org/10.1038/s41567-026-03454-6'],
     ];
 
     for (const [id, url] of expected) {
@@ -43,6 +44,14 @@ describe('source registry', () => {
     expect(record?.evidenceLevel).toBe('DEMONSTRATED');
     expect(record?.tags).toContain('liquid-crystals');
     expect(record?.summary).toContain('not evidence of electrically driven magnetic hopfion transport');
+  });
+
+  it('distinguishes measured LCCO magnetotransport from model-inferred pairing', () => {
+    const record = researchRecords.find((item) => item.id === 'duffy-tu-spin-fluctuation-pairing-lcco-2026');
+    expect(record?.evidenceLevel).toBe('DEMONSTRATED');
+    expect(record?.tags).toContain('model-supported-mechanism');
+    expect(record?.summary).toContain('does not directly observe');
+    expect(record?.summary).toContain('No HELIOS skyrmion');
   });
 
   it('does not report an incomplete registry as fully verified', () => {

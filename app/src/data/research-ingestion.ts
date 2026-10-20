@@ -1759,6 +1759,36 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 69,
     },
   },
+  {
+    id: 'duffy-tu-spin-fluctuation-pairing-lcco-2026',
+    title: 'Evidence for spin-fluctuation-mediated superconductivity in electron-doped cuprates',
+    source: 'C. M. Duffy, S. J. Tu, Q. H. Chen, J. S. Zhang et al. (Nature Physics 2026)',
+    url: 'https://doi.org/10.1038/s41567-026-03454-6',
+    publishedAt: '2026-10-19',
+    stage: 'established',
+    tags: [
+      'electron-doped-cuprates',
+      'lcco',
+      'antiferromagnetic-spin-fluctuations',
+      'superconducting-pairing',
+      'high-field-magnetoresistance',
+      'anisotropic-inelastic-scattering',
+      'boltzmann-transport-model',
+      'combinatorial-doping',
+      'model-supported-mechanism',
+    ],
+    summary:
+      'Experiments measure doping-resolved dc resistivity and high-field magnetoresistance in electron-doped La2-xCexCuO4 thin films over x=0.116–0.188. A Boltzmann transport analysis with AFM hot-spot anisotropic scattering extracts a temperature-linear inelastic coupling factor that drops about tenfold as superconducting Tc falls from near 25 K to zero. The correlation supports (but does not directly observe) antiferromagnetic spin-fluctuation-mediated pairing; the article itself says hole-doped cuprates show contrasting transport. No HELIOS skyrmion, hopfion or superconducting readout is demonstrated.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'duffy-tu-spin-fluctuation-pairing-lcco-2026',
+      year: 2026,
+      title: 'Cuprate Spin-Fluctuation Pairing Evidence (Duffy et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 70,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);

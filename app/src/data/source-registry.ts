@@ -81,6 +81,7 @@ const accessibleRecordIds = new Set([
   'yama-wu-gap-diamond-siv-spin-photon-2026',
   'prabhu-dixit-forbidden-quantum-harmonics-2026',
   'coelho-zhao-lc-skyrmion-hall-2026',
+  'duffy-tu-spin-fluctuation-pairing-lcco-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {

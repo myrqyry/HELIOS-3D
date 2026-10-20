@@ -4,7 +4,7 @@ summary: "This file tracks the highest-impact HELIOS-3D claims, where they appea
 stage: current
 tags: []
 figures: []
-updated: 2026-10-19
+updated: 2026-10-20
 ---
 import ClaimsTable from '../../../components/ClaimsTable';
 
@@ -86,6 +86,7 @@ graph TD
         L61["GaP-on-Diamond SiV Spin–Photon<br>Single-Shot Readout (Yama et al. 2026)"]:::lit
         L62["Theoretical Squeezed-Light Graphene<br>Forbidden Harmonics (Prabhu & Dixit 2026)"]:::lit
         L63["Shear-Driven LC Toron Hall Effect<br>(Coelho et al. 2026; analogue)"]:::lit
+        L64["LCCO Antiferromagnetic Scattering and<br>Pairing Correlation (Duffy et al. 2026)"]:::lit
     end
 
     subgraph Simulation_Validation ["Lane 2: Simulation Validation (Executable Templates)"]
@@ -234,6 +235,8 @@ graph TD
 | Theory predicts squeezed bicircular (counterrotating omega and 2omega) quantum light activates classically forbidden 3n harmonics in graphene, with helicity signatures and super-Poissonian second-order photon correlations | `literature-review.mdx` | Prabhu & Dixit, Physical Review B 114, L140301 (2026); DOI: `10.1103/v886-ypf7` | Quantum-optical HHG and modeled squeezed-light sensing (theoretical only) | No experiment demonstrated forbidden-harmonic activation, input-state reconstruction, low-energy sensing, magnetic-texture coupling or device operation | Compare coherent and squeezed input drives experimentally, including polarization-resolved forbidden-harmonic controls and output photon g² correlations; then independently test any magnetic-interface relevance |
 
 | Experiments and simulations show chiral-liquid-crystal torons and skyrmion tubes drift transversely under shear; tracer controls separate soliton Hall-like drift from much weaker fluid mass flow, while a Thiele-type theory identifies flow vorticity | `literature-review.mdx` | Coelho, Zhao, Amaral, Smalyukh, Telo da Gama & Tasinkevych, Nature Physics (19 Oct 2026); DOI: `10.1038/s41567-026-03379-0` | Soft-matter topological dynamics, shear-driven transport, Thiele analogue, boundary effects | Liquid-crystal director dynamics and viscous hydrodynamics are not LLG spin dynamics; theoretical cubic transverse mass flow is not a measurement of soliton Hall velocity; no electrically driven magnetic hopfion transport | Reproduce simulated LC Hall angle dependence, boundary reversal and tracer/soliton separation, then test corresponding predictions independently against magnetic dynamics equations before inferring HELIOS transport |
+
+| Doping-resolved d.c. resistivity and high-field MR in electron-doped LCCO (x=0.116–0.188) show a strongly anisotropic temperature-linear scattering channel; Boltzmann modeling associates AFM hot spots with a ~10-fold drop in the scattering scale as superconducting Tc goes from ~25 K to zero | `literature-review.mdx` | Duffy, Tu et al., Nature Physics (19 Oct 2026); DOI: `10.1038/s41567-026-03454-6` | Magnetic-fluctuation scattering, magnetotransport model discrimination, unconventional superconductivity | Pairing glue is inferred by correlation and modeling, not directly observed; electron-doped LCCO findings cannot automatically explain hole-doped cuprates or HELIOS magnets | Independently fit field/doping/temperature-resolved transport with alternative scattering mechanisms and magnetic structural evidence before applying to proposed superconducting/spintronic hybrid interfaces |
 
 
 ## Detailed Claims
@@ -850,3 +853,14 @@ graph TD
 **HELIOS relevance:** The paper provides a **cross-physics model-discrimination reference**, showing why apparent Hall-like motion cannot automatically be explained as passive advection and why boundaries, drive symmetry and topology need separate control experiments. Its reduced-order reasoning may inspire tests of magnetic skyrmion trajectories, but HELIOS magnetic soliton dynamics must use appropriate Landau–Lifshitz–Gilbert (LLG) and Thiele magnetic equations rather than importing hydrodynamic forces unchanged. `[PROPOSED — HELIOS]`
 **Does not support:** Direct electric-current-driven magnetic skyrmion or hopfion transport, real-space magnetic spin texture measurements, Hall electrical signals, room-temperature magnetic memory performance or a validated HELIOS readout stack.
 **Promotion criterion:** Distinguish drift from bulk background motion, measure transverse/longitudinal response under varied drives and anchoring conditions, and establish a magnetic-material-specific counterpart with separately validated magnetic dynamics before elevating any HELIOS transport claim.
+
+
+### Spin-Fluctuation Pairing Evidence from Electron-Doped Cuprate Magnetotransport
+**Claim level:** Demonstrated systematic magnetotransport and modeling trend; low-energy antiferromagnetic spin fluctuations as pairing glue is a model-supported mechanistic inference
+**Subsystem:** Doping-resolved normal-state transport, AFM fluctuations, Fermi-surface hotspots, superconducting pairing diagnostics, Boltzmann magnetoresistance modeling
+**Source:** C. M. Duffy, S. J. Tu, Q. H. Chen, J. S. Zhang et al., *Evidence for spin-fluctuation-mediated superconductivity in electron-doped cuprates*, *Nature Physics* (19 October 2026), DOI: `10.1038/s41567-026-03454-6`. Data and fitting code: `10.34973/x0sx-6q62`.
+**Supported measurements:** The authors use combinatorial thin-film growth of electron-doped La2-xCexCuO4 (LCCO) on SrTiO3, enabling 19 investigated concentrations across x=0.116–0.188, with fine doping steps of ~0.003 or less. They measure d.c. resistivity and high-field orbital magnetoresistance; anisotropic scattering is needed to reproduce both their temperature and field dependence. One sample-to-sample dataset requires an explicitly documented factor-1.5 resistivity normalization at overlapping x=0.159. `[DEMONSTRATED — measurements]`
+**Mechanistic interpretation:** Semiclassical Boltzmann modeling with AFM Brillouin-zone hot spots and current-vertex corrections identifies the low-temperature anisotropic inelastic scattering with low-energy antiferromagnetic spin fluctuations at commensurate wavevector (pi, pi). The extracted coupling factor g(x) decreases by approximately **an order of magnitude** as Tc decreases from near **25 K to zero** with doping. The authors take the scattering–Tc correlation as evidence for spin-fluctuation-mediated electron pairing in LCCO and other *electron-doped* cuprates. This is a **model-supported causal inference**, not direct imaging of exchanged spin fluctuations or proof of universality across superconducting families. Contrasting hole-doped cuprate MR demonstrates a separate unresolved mechanism. `[INFERRED — pairing mechanism]`
+**HELIOS relevance:** A rigorous template for testing whether measured electronic transport actually supports a magnetic-fluctuation mechanism: use systematic doping/temperature/field sweeps, constrain fits with multiple observables and vertex corrections, and explicitly compare alternative scattering scenarios. This is a materials-characterization lesson, not a near-term proposal to make a superconducting hopfion device. `[PROPOSED — transfer of experimental methodology]`
+**Does not support:** Magnetic hopfion stability, current-driven read/write, magnetic readout, superconductivity at room temperature, or effective spin-scattering coupling in the planned HELIOS material stack.
+**Promotion criterion:** Reproduce the relevant scattering correlation and rule out alternatives in a *HELIOS-relevant* magnetic film using measured Hall/MR anisotropy, doping or gate sweeps, field/temperature controls and a separately validated magnetic state.

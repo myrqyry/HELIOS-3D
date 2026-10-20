@@ -4,7 +4,7 @@ summary: "Interactive evidence mapping and literature analysis for HELIOS-3D."
 stage: established
 tags: ["DEMONSTRATED", "INFERRED", "PROPOSED"]
 figures: []
-updated: 2026-10-19
+updated: 2026-10-20
 ---
 import LiteratureTimeline from '../../../components/charts/LiteratureTimeline.tsx';
 import { ExpandableChunk, TermTooltip, MetricPopover } from '../../../components/ui';
@@ -914,6 +914,19 @@ Coelho, Zhao, Amaral, Smalyukh, Telo da Gama and Tasinkevych, *A liquid-crystal 
 **Boundary:** No measured hopfion electrical readout, spin-current switching, magnetic toron flow, or device-scale magnetic integration is demonstrated by this study.
 </ExpandableChunk>
 
+<ExpandableChunk
+  title="Electron-Doped Cuprate Spin-Fluctuation Scattering and Pairing (Duffy et al., Nature Physics 2026)"
+  summary="LCCO magnetotransport measurements and constrained fits connect anisotropic AFM-scattering strength with superconducting Tc."
+>
+Duffy, Tu, Chen, Zhang et al., *Evidence for spin-fluctuation-mediated superconductivity in electron-doped cuprates*, *Nature Physics* (19 October 2026), DOI: `10.1038/s41567-026-03454-6`, study **La2-xCexCuO4** (LCCO) across **19 electron-doping values** from x=0.116 to 0.188 with fine combinatorial-film doping steps. Measured d.c. resistivity, Hall coefficient and high-field magnetoresistance are analyzed through semiclassical Boltzmann transport, where hot-spot scattering and current-vertex corrections account for strong Fermi-surface anisotropy. `[DEMONSTRATED — measured magnetotransport and fits]`
+
+**Main result and inference:** The fitted anisotropic, temperature-linear inelastic scattering component decreases by approximately **tenfold** as doping suppresses superconducting **Tc from ~25 K to zero**. The scattering dependence is consistent with commensurate (pi, pi) antiferromagnetic spin fluctuations, and the authors interpret its strong correlation with Tc as support for **spin-fluctuation-mediated Cooper pairing**. This is not direct experimental observation of the microscopic pairing interaction; it is a mechanism inferred by constrained transport modeling. By contrast, **hole-doped cuprates** exhibit qualitatively different high-field transport, so the same model cannot simply be extrapolated to all cuprates. `[INFERRED — microscopic pairing]`
+
+**HELIOS connection:** A valuable example of a falsifiable measurement program linking a *spin-related microscopic hypothesis* to several independent transport observables. It informs how to validate material-dependent magnetic scattering and Hall response, while **providing no evidence that the HELIOS stack superconducts, hosts hopfions or has a working magnetic readout**. `[PROPOSED — methodology transfer]`
+
+**Reproducibility:** The paper offers experiment/model data and code at DOI `10.34973/x0sx-6q62`. The two combinatorial-film datasets require special attention to their stated inter-film resistivity normalization when comparing absolute values.
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -1087,6 +1100,9 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: Magnetotransport-Constrained Spin-Fluctuation Pairing
+- **Duffy, Tu et al. 2026 (Nature Physics):** Doping-resolved LCCO orbital MR and d.c. transport yield AFM-hotspot anisotropic scattering that tracks Tc; the spin-fluctuation pairing mechanism is model-supported rather than directly visualized. Transfer to HELIOS is methodological, not material-specific.
 
 ### Evidence Lane: Liquid-Crystal Topological Transport Analogue
 - **Coelho et al. 2026 (Nature Physics):** Shear-driven transverse motion of chiral-liquid-crystal torons and skyrmion tubes, distinct from tracer advection; flow vorticity, anchoring conditions and a Thiele analogue explain Hall-like deflection. Magnetic HELIOS transfer is proposed, not demonstrated.
