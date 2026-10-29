@@ -4,7 +4,7 @@ summary: "Interactive evidence mapping and literature analysis for HELIOS-3D."
 stage: established
 tags: ["DEMONSTRATED", "INFERRED", "PROPOSED"]
 figures: []
-updated: 2026-10-20
+updated: 2026-10-28
 ---
 import LiteratureTimeline from '../../../components/charts/LiteratureTimeline.tsx';
 import { ExpandableChunk, TermTooltip, MetricPopover } from '../../../components/ui';
@@ -940,6 +940,19 @@ Charity Plata, Brookhaven National Laboratory, *First-of-a-Kind Super Intelligen
 **Follow-up research:** Track the as-yet unpublished detailed technical paper and the proposed 2027 DIII-D trials. A secondary news summary is available at https://interestingengineering.com/energy/us-smart-chip-studies-million-plasma-per-sec.
 </ExpandableChunk>
 
+<ExpandableChunk
+  title="Beam-Shaped Pt/Co All-Optical Magnetic Domain Switching (Khalid et al., Nature Communications 2026)"
+  summary="Field-free, multishot structured-light switching in Pt/Co repeats through N=9; beam shape changes helicity dependence."
+>
+Khalid, Patel, Sadzi, El Hadri, Montoya, Mangin, Fullerton and Ndao, *Optical beam shaping induced reconfigurable magnetic domains*, *Nature Communications* **17**, 10843 (15 September 2026), DOI `10.1038/s41467-026-77572-3`, experimentally demonstrate magnetization reversal in standalone **[Pt/Co]N** multilayers through **N=9**, without external magnetic bias field. The structured light's focusing and polarization change the observed behavior from **helicity-dependent, multishot domain-wall propagation** to **helicity-independent local reversal**. `[DEMONSTRATED]`
+
+An **800 nm, ~120 fs** laser pulse source with vector-beam shaping yields measured focal spots about **0.96–1.92 µm** (helicity-independence near **1.36 µm** in a studied regime). The magnetization reversal involves local heating, initial domain nucleation and **multiple pulses** expanding the domain. The time width of one laser pulse is **not** the overall stable-bit write latency. `[DEMONSTRATED — laboratory materials physics]`
+
+**The headline boundary:** The claim that this could make magnetic memory **1000× faster** is an engineering projection, not a completed memory-chip or an end-to-end throughput measurement. On-chip lasers, much smaller few-hundred-nanometer spots and real memory arrays remain challenges. No topologically identified hopfion is written.
+
+**HELIOS relevance:** A practical *optical-write candidate* for the **Pt/Co materials family**, rather than changing our planar first-build selection. Test equivalence in the actual Ir/Co/Pt or Pt/Co/Ir stack, characterize beam/thermal effects and validate magnetic texture creation plus electrical state readout independently. `[PROPOSED]`
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -1113,6 +1126,9 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: Structured-Light Magnetic Domain Writing
+- **Khalid et al. 2026 (Nature Communications):** Field-free helicity-dependent or helicity-independent multishot domain reversal in Pt/Co multilayers through nine repeats under shaped femtosecond beams. Optical hopfion write/read and >1000× complete memory benchmarks are not demonstrated.
 
 ### Evidence Lane: Reported Superconducting Neuromorphic Plasma-Stream Inference
 - **Brookhaven/Great Sky 2026 (institutional announcement):** Laboratory superconducting-neural-chip processing of DIII-D experimental samples acquired at 1 MSa/s (anomaly/disruption tasks), and TORAX-generated simulated plasma data (sawtooth instability task); technical article and 2027 deployment pending. No million full simulations/s, latency/energy comparison or HELIOS-specific result is established.

@@ -24,6 +24,7 @@ describe('source registry', () => {
       ['coelho-zhao-lc-skyrmion-hall-2026', 'https://doi.org/10.1038/s41567-026-03379-0'],
       ['duffy-tu-spin-fluctuation-pairing-lcco-2026', 'https://doi.org/10.1038/s41567-026-03454-6'],
       ['bnl-great-sky-superconducting-neural-plasma-2026', 'https://www.bnl.gov/newsroom/news.php?a=123222'],
+      ['khalid-patel-optical-beam-shaping-pt-co-2026', 'https://doi.org/10.1038/s41467-026-77572-3'],
     ];
 
     for (const [id, url] of expected) {
@@ -62,6 +63,15 @@ describe('source registry', () => {
     expect(record?.tags).toContain('technical-paper-pending');
     expect(record?.summary).toContain('One million input samples per second is NOT a million complete plasma simulations per second');
     expect(record?.summary).toContain('not demonstrated');
+  });
+
+  it('keeps multishot optical domains separate from device-speed and hopfion claims', () => {
+    const record = researchRecords.find((item) => item.id === 'khalid-patel-optical-beam-shaping-pt-co-2026');
+    expect(record?.evidenceLevel).toBe('DEMONSTRATED');
+    expect(record?.publishedAt).toBe('2026-09-15');
+    expect(record?.tags).toContain('multishot-nucleation');
+    expect(record?.summary).toContain('NOT a measured memory-device benchmark');
+    expect(record?.summary).toContain('No single-shot on-chip writer');
   });
 
   it('does not report an incomplete registry as fully verified', () => {

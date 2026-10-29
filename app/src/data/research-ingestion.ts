@@ -1823,6 +1823,26 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 71,
     },
   },
+  {
+    id: 'khalid-patel-optical-beam-shaping-pt-co-2026',
+    title: 'Optical beam shaping induced reconfigurable magnetic domains',
+    source: 'Muhammad Waleed Khalid, Sheena K. K. Patel, Koffi-Emanuel Sadzi et al. (Nature Communications 17, 10843, 2026)',
+    url: 'https://doi.org/10.1038/s41467-026-77572-3',
+    publishedAt: '2026-09-15',
+    stage: 'established',
+    tags: ['all-optical-switching', 'pt-co', 'ferromagnetic-multilayers', 'beam-shaping', 'femtosecond-laser', 'helicity-dependent', 'helicity-independent', 'multishot-nucleation', 'domain-wall-propagation', 'planar-write-path'],
+    summary:
+      'Experiments in [Pt/Co]N multilayers up to N=9 show that engineered femtosecond beam size and polarization select helicity-dependent multishot domain-wall propagation or tightly focused helicity-independent reversal, without magnetic bias fields. Focus spots range from ~0.96 to 1.92 µm, with a ~1.36 µm crossover in the tested regime; multiple pulses nucleate and enlarge switched domains. The advertised >1000x memory speed-up is a projected potential, NOT a measured memory-device benchmark. No single-shot on-chip writer, 3D hopfion switching or integrated HELIOS readout was demonstrated.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'khalid-patel-optical-beam-shaping-pt-co-2026',
+      year: 2026,
+      title: 'Beam-Shaped Pt/Co Optical Domain Switching (Khalid et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 72,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);

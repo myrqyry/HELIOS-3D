@@ -83,6 +83,7 @@ const accessibleRecordIds = new Set([
   'coelho-zhao-lc-skyrmion-hall-2026',
   'duffy-tu-spin-fluctuation-pairing-lcco-2026',
   'bnl-great-sky-superconducting-neural-plasma-2026',
+  'khalid-patel-optical-beam-shaping-pt-co-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {
