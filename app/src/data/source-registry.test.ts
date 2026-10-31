@@ -25,6 +25,7 @@ describe('source registry', () => {
       ['duffy-tu-spin-fluctuation-pairing-lcco-2026', 'https://doi.org/10.1038/s41567-026-03454-6'],
       ['bnl-great-sky-superconducting-neural-plasma-2026', 'https://www.bnl.gov/newsroom/news.php?a=123222'],
       ['khalid-patel-optical-beam-shaping-pt-co-2026', 'https://doi.org/10.1038/s41467-026-77572-3'],
+      ['kobori-cryptochrome-chiral-spin-2026', 'https://doi.org/10.1021/acs.jpclett.6c02747'],
     ];
 
     for (const [id, url] of expected) {
@@ -72,6 +73,15 @@ describe('source registry', () => {
     expect(record?.tags).toContain('multishot-nucleation');
     expect(record?.summary).toContain('NOT a measured memory-device benchmark');
     expect(record?.summary).toContain('No single-shot on-chip writer');
+  });
+
+  it('retains the cryptochrome spectroscopy and predicted compass boundary', () => {
+    const record = researchRecords.find((item) => item.id === 'kobori-cryptochrome-chiral-spin-2026');
+    expect(record?.evidenceLevel).toBe('DEMONSTRATED');
+    expect(record?.publishedAt).toBe('2026-10-30');
+    expect(record?.tags).toContain('model-fitted-ciss');
+    expect(record?.summary).toContain('332.5 mT');
+    expect(record?.summary).toContain('not measured magnetic navigation');
   });
 
   it('does not report an incomplete registry as fully verified', () => {

@@ -1843,6 +1843,31 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 72,
     },
   },
+  {
+    id: 'kobori-cryptochrome-chiral-spin-2026',
+    title: 'Chirality-Induced Spin Selectivity in Photoinduced Charge-Separations of Cryptochrome: Potential Role in Magnetoreception',
+    source: 'Yasuhiro Kobori, Misato Hamada, Tatsuya Iwata, Hiroki Nagashima, Masaaki Fuki, Hideki Kandori & Stefan Weber (Journal of Physical Chemistry Letters 2026)',
+    url: 'https://doi.org/10.1021/acs.jpclett.6c02747',
+    publishedAt: '2026-10-30',
+    stage: 'established',
+    tags: [
+      'cryptochrome-dash', 'xenopus-laevis', 'photoinduced-charge-separation',
+      'chiral-spin-selectivity', 'ciss', 'model-fitted-ciss', 'tryptophan-twist',
+      'radical-pairs', 'singlet-triplet-dynamics', 'time-resolved-epr',
+      'spin-coherence', 'low-temperature-epr', 'bio-interface',
+    ],
+    summary:
+      'Time-resolved EPR of Xenopus laevis CRY-DASH at 120, 213 and 240 K, interpreted using spin-density-matrix simulations, supports an 8 +/- 1% model-fitted CISS contribution to secondary FAD/tryptophan radical-pair spin polarization and <=6% in the tertiary pair; twisting of an oxidized tryptophan is a proposed structural mechanism, not directly imaged motion. Model signaling-product yield anisotropy increases from ~0.3% to 1.6% upon adding 6% CISS, calculated at 332.5 mT (far above Earth field). This is not measured magnetic navigation or validated ambient-temperature magnetic sensing, and does not demonstrate HELIOS spin transport or hopfion readout.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'kobori-cryptochrome-chiral-spin-2026',
+      year: 2026,
+      title: 'Cryptochrome Radical-Pair CISS Spectroscopy (Kobori et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 73,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);

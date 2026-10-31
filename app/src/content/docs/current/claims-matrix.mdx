@@ -4,7 +4,7 @@ summary: "This file tracks the highest-impact HELIOS-3D claims, where they appea
 stage: current
 tags: []
 figures: []
-updated: 2026-10-20
+updated: 2026-10-31
 ---
 import ClaimsTable from '../../../components/ClaimsTable';
 
@@ -89,6 +89,7 @@ graph TD
         L64["LCCO Antiferromagnetic Scattering and<br>Pairing Correlation (Duffy et al. 2026)"]:::lit
         L65["Superconducting Neuromorphic Plasma<br>Streaming (BNL & Great Sky 2026; press)"]:::lit
         L66["Focused Pt/Co All-Optical Domain<br>Switching (Khalid et al. 2026)"]:::lit
+        L67["Cryptochrome Spin-Selective Radical Pair<br>Spectroscopy (Kobori et al. 2026)"]:::lit
     end
 
     subgraph Simulation_Validation ["Lane 2: Simulation Validation (Executable Templates)"]
@@ -243,6 +244,8 @@ graph TD
 | In a laboratory demonstration reported by Brookhaven, Great Sky superconducting neural-network hardware kept pace with a DIII-D dataset sampled at 1 million samples/s in anomaly/disruption tasks and analyzed TORAX synthetic data for sawtooth-onset prediction; detailed peer-reviewed benchmarking has not been published | `literature-review.mdx` | Brookhaven National Laboratory, BNL Newsroom 19 Oct 2026 (institutional press release, technical paper pending): https://www.bnl.gov/newsroom/news.php?a=123222; Interesting Engineering 19 Oct 2026: https://interestingengineering.com/energy/us-smart-chip-studies-million-plasma-per-sec | Superconducting neuromorphic edge inference, fusion plasma signal classification, physics control architectures | 1 million *input samples* per second is not 1 million independent plasma simulations, nor an established 1 microsecond inference latency; classification metrics, cryogenic system energy, peer-reviewed model details and closed-loop DIII-D deployment not supplied | Obtain the technical paper, reproducible model/samples, chip-vs-silicon baselines, end-to-end throughput/latency, accuracy/false-alarm metrics and full cryogenic power before extrapolating to a HELIOS magnetic-texture edge controller |
 
 | Beam-engineered excitation in stand-alone [Pt/Co]N multilayers through N=9 produces field-free multishot helicity-dependent domain propagation or tightly focused helicity-independent magnetization reversal without changing film composition | `literature-review.mdx`, `alternative-materials-and-methods.mdx` | Khalid, Patel et al., Nature Communications 17, 10843 (15 Sep 2026); DOI `10.1038/s41467-026-77572-3`; ScienceDaily overview 27 Oct 2026 | Planar ferromagnet optical writing, vector-beam focusing, domain wall control | The >1000x speed gain is an estimate, not an actual memory write throughput; 120 fs pulse width is not full write latency; multiple shots, micrometer-scale focus, and specialized bench laser are required; no 3D hopfion written | Reproduce pulse-count/spot/helicity/fluence-dependent magnetic reversal in a HELIOS-specific Pt/Co/Ir film, measure thermal effects, topology and retention, and demonstrate electrical state readout and energy/timing before calling it an optical memory device |
+
+| Time-resolved EPR of Xenopus CRY-DASH identifies charge-separated radical-pair spin-polarization patterns modeled by ~8 ± 1% secondary and ≤6% tertiary CISS; simulations predict 0.3%→1.6% anisotropy at 332.5 mT | `literature-review.mdx` | Kobori et al., Journal of Physical Chemistry Letters (30 Oct 2026); DOI `10.1021/acs.jpclett.6c02747` | CISS and molecular conformational control of spin-polarized radical-pair chemistry | CISS percentages are spin-dynamics-fit estimates, twisting tryptophan a hypothesis, anisotropy modeled at 332.5 mT, EPR measured at 120–240 K, no Earth-strength magnetoreception or animal behavior established | Repeat TREPR with isotopic, temperature, field-strength and chirality-conformation controls; directly measure signaling-state yield anisotropy near Earth field and demonstrate an actual magnetic-device interface before claiming HELIOS sensor integration |
 
 
 ## Detailed Claims
@@ -891,3 +894,14 @@ graph TD
 **HELIOS relevance:** Unlike remote optical analogues, this shares the **Pt/Co magnetic materials family** used for HELIOS's planar-first candidate stack. Explore shaped optical write pulses as an *alternative* to electrical/SOT excitation, while retaining independent electrical readout. The experimental standalone Pt/Co repeats are not the same as Ir/Co/Pt or Pt/Co/Ir stacks, and ordinary switched domains do not establish topologically nontrivial solitons. `[PROPOSED]`
 **Does not support:** Benchmarked optical memory 1000× faster than field writing, 1000× energy efficiency, single-shot stable writing, on-chip integrated laser operation, achieved few-hundred-nm focus, magnetic hopfion or skyrmion state-selective switching, or demonstrated HELIOS readout.
 **Promotion criterion:** Test actual stack composition; report pulse fluence, spot size, helicity, pulse count, final domain structure, magnetic topology, endurance, retention and total system energy/latency, and read back the state electrically.
+
+
+### Cryptochrome Radical-Pair Spin Selectivity and Molecular Conformation
+**Claim level:** Experimental TREPR spectra with model-fitted CISS contributions; signaling-field anisotropy and biological compass relevance are predictions
+**Subsystem:** Biomolecular chiral spin transport, radical-pair spin chemistry, EPR magnetometry, conformationally modulated spin states
+**Source:** Yasuhiro Kobori, Misato Hamada, Tatsuya Iwata, Hiroki Nagashima, Masaaki Fuki, Hideki Kandori & Stefan Weber, *Chirality-Induced Spin Selectivity in Photoinduced Charge-Separations of Cryptochrome: Potential Role in Magnetoreception*, *Journal of Physical Chemistry Letters* (30 October 2026), DOI `10.1021/acs.jpclett.6c02747`.
+**Supported observation and fit:** Laser-excited **Xenopus laevis CRY-DASH** charge-separated FAD/tryptophan radical pairs were investigated by **time-resolved EPR at 120, 213 and 240 K**. Spin-density-matrix and kinetic fits to secondary FAD/radical W_B(H) spectra require **8 ± 1% CISS** in the reported model; a **≤6%** contribution is inferred for a terminal W_C(H) radical pair. Conformational twisting of oxidized tryptophan is a plausible explanation, not directly imaged motion. `[DEMONSTRATED — spectra; INFERRED — fitted CISS mechanism]`
+**Predicted compass amplification:** A radical-pair signaling model raises normalized angular yield anisotropy from **~0.3% without CISS to ~1.6% with 6% CISS** and predicts a difference upon magnetic-field direction reversal. The displayed calculation is at **332.5 mT**, far stronger than Earth's ~25–65 µT field. The tested **XlCRY-DASH is explicitly not itself an established magnetoreceptor**. It does not establish perception by migratory birds or a usable Earth-strength compass. `[INFERRED — spin-chemical model]`
+**HELIOS relevance:** The source provides a *distinct molecular interface hypothesis*: conformational rearrangements in a chiral photoactive molecule may alter coupled-spin polarization without an intrinsically magnetic macroscopic film. A candidate biochemical interface would need magnetic- and spin-transport controls and experimental coupling to a HELIOS-readable signal. Its chemistry is not analogous to magnetization-twist topology or direct hopfion spin transport. `[PROPOSED]`
+**Does not support:** Ambient-temperature CISS magnitude in this specific cryptochrome; direct experimental biomolecular yield compass modulation in an Earth's magnetic field; validated animal navigation; chiral hopfion-based CISS, device-scale spin-current detection or a HELIOS magnetic sensor.
+**Promotion criterion:** Perform systematic EPR and optical reaction-yield experiments with independent controls for protein structure, chirality, magnetic field magnitude/direction, temperature and background spin chemistry, then validate a fabricated spin-electronic interface rather than treating a spectroscopic fit as a device.

@@ -4,7 +4,7 @@ summary: "Interactive evidence mapping and literature analysis for HELIOS-3D."
 stage: established
 tags: ["DEMONSTRATED", "INFERRED", "PROPOSED"]
 figures: []
-updated: 2026-10-28
+updated: 2026-10-31
 ---
 import LiteratureTimeline from '../../../components/charts/LiteratureTimeline.tsx';
 import { ExpandableChunk, TermTooltip, MetricPopover } from '../../../components/ui';
@@ -203,6 +203,8 @@ Shi et al. (PRL 2026) demonstrate the deterministic nucleation of 3D fractional 
 Vardi et al. (Chem 2026) demonstrate that magnetic surfaces can filter isotopes ($^{13}C$ vs $^{12}C$) in chiral molecules. 
 
 **Significance:** Since hopfions are inherently chiral, this provides a foundation for HELIOS-3D as a **programmable CISS interface** for bio-chemical sensing. `[PROPOSED]`
+
+**2026 cryptochrome boundary:** Kobori et al. (DOI `10.1021/acs.jpclett.6c02747`) report low-temperature TREPR spin signals fit with a modest CISS term in photoactivated cryptochrome. That supports studying **molecular conformational modulation of spin polarization**, not automatically spin selectivity of magnetic hopfions; its large compass-anisotropy gain is a **prediction at 332.5 mT**, not observed Earth-strength sensing. `[DEMONSTRATED — TREPR; INFERRED — CISS fits and yield model; PROPOSED — HELIOS transfer]`
 </ExpandableChunk>
 
 <ExpandableChunk 
@@ -953,6 +955,17 @@ An **800 nm, ~120 fs** laser pulse source with vector-beam shaping yields measur
 **HELIOS relevance:** A practical *optical-write candidate* for the **Pt/Co materials family**, rather than changing our planar first-build selection. Test equivalence in the actual Ir/Co/Pt or Pt/Co/Ir stack, characterize beam/thermal effects and validate magnetic texture creation plus electrical state readout independently. `[PROPOSED]`
 </ExpandableChunk>
 
+<ExpandableChunk
+  title="Cryptochrome Radical-Pair CISS from Time-Resolved EPR (Kobori et al., JPCL 2026)"
+  summary="Spin-model fits to low-temperature cryptochrome EPR yield 8 ± 1% CISS in a secondary radical pair; predicted compass anisotropy is not directly measured."
+>
+Kobori, Hamada, Iwata, Nagashima, Fuki, Kandori and Weber, *Chirality-Induced Spin Selectivity in Photoinduced Charge-Separations of Cryptochrome: Potential Role in Magnetoreception*, *Journal of Physical Chemistry Letters* (30 October 2026), DOI `10.1021/acs.jpclett.6c02747`, studied **Xenopus laevis cryptochrome-DASH** under optical excitation using **time-resolved electron paramagnetic resonance (TREPR)** at **120, 213 and 240 K**. The spectra are consistent with a spin-dynamics model requiring **8 ± 1% chirality-induced spin selectivity (CISS)** in the secondary FAD/oxidized-tryptophan radical pair, and **≤6%** in the tertiary charge-separated state. The structural explanation involves a possible **twisting rearrangement of tryptophan**, not a directly observed molecular rotation. `[DEMONSTRATED — spectroscopic signals; INFERRED — fitted CISS and conformation]`
+
+**The predicted compass result:** With a 6% CISS term, a quantum spin-chemical model predicts normalized chemical signaling anisotropy increasing from **~0.3% to 1.6%**. The illustrated computation uses an applied field of **332.5 mT**, far above Earth's ~25–65 µT. The paper expressly notes that the studied XlCRY-DASH itself is **not a candidate magnetoreceptor**, and neither direct organism navigation nor physiological Earth-field compass sensitivity was experimentally demonstrated. `[INFERRED — modeled signal]`
+
+**HELIOS connection:** An appealing, but **separate**, route for chiral biomolecular interface engineering: local protein conformation could influence spin-state transfer and downstream chemical readout. It complements the pre-existing CISS molecular research; it does **not** establish any physical coupling to a magnetic texture, skyrmion, hopfion, or device-scale spin current. `[PROPOSED — future interface experiment]`
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -1126,6 +1139,9 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: Biomolecular Radical-Pair CISS and Spin Chemistry
+- **Kobori et al. 2026 (Journal of Physical Chemistry Letters):** Low-temperature time-resolved cryptochrome-DASH EPR with 8 ± 1% secondary / ≤6% tertiary model-fitted CISS, and predicted chemical-yield anisotropy 0.3%→1.6% at 332.5 mT. No experimental Earth's-field compass or HELIOS interface has been demonstrated.
 
 ### Evidence Lane: Structured-Light Magnetic Domain Writing
 - **Khalid et al. 2026 (Nature Communications):** Field-free helicity-dependent or helicity-independent multishot domain reversal in Pt/Co multilayers through nine repeats under shaped femtosecond beams. Optical hopfion write/read and >1000× complete memory benchmarks are not demonstrated.
