@@ -85,6 +85,7 @@ const accessibleRecordIds = new Set([
   'bnl-great-sky-superconducting-neural-plasma-2026',
   'khalid-patel-optical-beam-shaping-pt-co-2026',
   'kobori-cryptochrome-chiral-spin-2026',
+  'heimig-weber-res2-polaritonic-flatbands-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {

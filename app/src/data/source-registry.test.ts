@@ -26,6 +26,7 @@ describe('source registry', () => {
       ['bnl-great-sky-superconducting-neural-plasma-2026', 'https://www.bnl.gov/newsroom/news.php?a=123222'],
       ['khalid-patel-optical-beam-shaping-pt-co-2026', 'https://doi.org/10.1038/s41467-026-77572-3'],
       ['kobori-cryptochrome-chiral-spin-2026', 'https://doi.org/10.1021/acs.jpclett.6c02747'],
+      ['heimig-weber-res2-polaritonic-flatbands-2026', 'https://doi.org/10.1038/s41563-026-02776-3'],
     ];
 
     for (const [id, url] of expected) {
@@ -82,6 +83,15 @@ describe('source registry', () => {
     expect(record?.tags).toContain('model-fitted-ciss');
     expect(record?.summary).toContain('332.5 mT');
     expect(record?.summary).toContain('not measured magnetic navigation');
+  });
+
+  it('preserves the distinction between optical band topology and magnetic hopfion states', () => {
+    const record = researchRecords.find((item) => item.id === 'heimig-weber-res2-polaritonic-flatbands-2026');
+    expect(record?.evidenceLevel).toBe('DEMONSTRATED');
+    expect(record?.publishedAt).toBe('2026-10-29');
+    expect(record?.tags).toContain('momentum-space-polarization-topology');
+    expect(record?.summary).toContain('directional, not 2D-flat');
+    expect(record?.summary).toContain('no magnetic hopfion');
   });
 
   it('does not report an incomplete registry as fully verified', () => {

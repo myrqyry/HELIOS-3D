@@ -1868,6 +1868,38 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 73,
     },
   },
+  {
+    id: 'heimig-weber-res2-polaritonic-flatbands-2026',
+    title: 'Topological control of polaritonic flatbands in anisotropic van der Waals metasurfaces',
+    source: 'Connor Heimig, Thomas Weber, Cristina Cruciano et al. (Nature Materials 2026; optical photonics)',
+    url: 'https://doi.org/10.1038/s41563-026-02776-3',
+    publishedAt: '2026-10-29',
+    stage: 'established',
+    tags: [
+      'rhenium-disulfide',
+      'res2',
+      'anisotropic-van-der-waals',
+      'metasurface',
+      'quasi-bound-state-in-continuum',
+      'momentum-space-polarization-topology',
+      'half-integer-dirac-points',
+      'directional-flatbands',
+      'exciton-polaritons',
+      'polarization-resolved-strong-coupling',
+      'room-temperature-optics',
+    ],
+    summary:
+      'Room-temperature transmission and momentum-space polarimetry of patterned anisotropic ReS2 metasurfaces, supported by resonant-state expansion and full-wave calculations, demonstrate a far-field optical polarization vortex of integer charge -1 splitting into two -1/2 Dirac-point singularities. Orthogonal excitation polarizations select nearly dispersionless photonic directions, with >100-fold reduced curvature (directional, not 2D-flat); fitted Rabi splittings of 110 and 108 meV establish two anisotropic exciton-polariton strong-coupling branches. The half-integer charges belong to optical momentum-space polarization, not real-space magnetic texture; no magnetic hopfion, skyrmion, polariton laser, quantum logic or HELIOS readout was demonstrated.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'heimig-weber-res2-polaritonic-flatbands-2026',
+      year: 2026,
+      title: 'Topological ReS2 Polaritonic Directional Flatbands (Heimig et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 74,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);
