@@ -4,7 +4,7 @@ summary: "Interactive evidence mapping and literature analysis for HELIOS-3D."
 stage: established
 tags: ["DEMONSTRATED", "INFERRED", "PROPOSED"]
 figures: []
-updated: 2026-10-31
+updated: 2026-11-03
 ---
 import LiteratureTimeline from '../../../components/charts/LiteratureTimeline.tsx';
 import { ExpandableChunk, TermTooltip, MetricPopover } from '../../../components/ui';
@@ -979,6 +979,19 @@ Heimig, Weber, Cruciano et al., *Topological control of polaritonic flatbands in
 **Boundary:** The fractional topological charges describe **momentum-space optical polarization**, not a skyrmion or Hopf charge of magnetization in real space. Quantum emitters, low-threshold lasing and logic are proposed applications, not demonstrated completed devices. Public study data: `10.5281/zenodo.22256282`.
 </ExpandableChunk>
 
+<ExpandableChunk
+  title="Spontaneous Valency: Flexible Ligands Program Nanoparticle Coordination (Sbalbi et al., Nature Materials 2026)"
+  summary="Experiments and simulations show that isotropic nanoparticles with soft charged polymer coronas can assemble into unexpectedly low-coordination lattices."
+>
+Sbalbi, Kronenberger, Shinzawa, Ye, Jayaraman and Macfarlane, *Breaking symmetry in nanoparticle superlattices via spontaneous valency*, *Nature Materials* (2 November 2026), DOI `10.1038/s41563-026-02787-0`, show a nonintuitive route to directional bonding: **isotropic particles**, grafted with **flexible, oppositely charged polymer coronas**, reorganize their ligands at interfaces during electrostatic assembly. The resulting effective **valency (neighbor coordination)** emerges *during* assembly without hard-particle facets or spatially prepatterned patch chemistry. Experiment and molecular simulation demonstrate that increasing ligand deformability can give **lower-coordination, lower-density, lower-symmetry structures** compared with hard-sphere/maximum-contact expectations. WAXS supports PEG ligand alignment. `[DEMONSTRATED — structural superlattices]`
+
+**What to exploit:** The **softness of the connection layer** is a new handle for steering network topology independently of the gross particle geometry. The team varies particle size and ligand length to change assembly structures. For HELIOS this is a candidate *structural design principle*, not a demonstrated method of creating magnetic junctions. A simulation-first replication is practical because the authors provide setup and analysis code (Kronenberger v1.0.0, Zenodo DOI `10.5281/zenodo.23045198`). `[PROPOSED — HELIOS transfer]`
+
+**Hard limitation:** Long flexible organic spacers between particle cores may *reduce* direct electronic transport and exchange coupling, or introduce thermal/solvent/aging sensitivity. No magnetic nanoparticles, skyrmions/hopfions, current paths, functioning spin logic or 3D magnetic device are tested in this paper. Coordination number is not device performance.
+
+**Candidate verification:** Sweep ligand deformability, contour length and nanoparticle size in the original simulation model; compare coordination-number distributions, radial distribution functions and diffraction-like structure factors. Only after reproducing the published trend test magnetic-particle analogues and measured spin/dipolar/electrical connectivity. This should stay alongside—not replace—HELIOS's planar-first demonstrator.
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -1152,6 +1165,9 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: Ligand-Driven Nanoparticle Superlattice Geometry
+- **Sbalbi, Kronenberger et al. 2026 (Nature Materials):** Flexible charged ligand coronas spontaneously create effective contact valency and lower-coordination isotropic-particle superlattices; PEG alignment corroborated by WAXS. Magnetic networking, spin transport, and HELIOS-specific scaffolds remain future hypotheses.
 
 ### Evidence Lane: Anisotropic Optical Flatbands and Fractional Polarization Topology
 - **Heimig, Weber et al. 2026 (Nature Materials):** ReS2 qBIC metasurface exhibits experimentally resolved -1-to-two-(-1/2) reciprocal-space optical polarization vortices, >100x directional curvature suppression, and 110/108 meV strong-coupled room-temperature polariton branches; magnetic texture coupling remains proposed.

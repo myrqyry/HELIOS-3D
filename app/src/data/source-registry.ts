@@ -86,6 +86,7 @@ const accessibleRecordIds = new Set([
   'khalid-patel-optical-beam-shaping-pt-co-2026',
   'kobori-cryptochrome-chiral-spin-2026',
   'heimig-weber-res2-polaritonic-flatbands-2026',
+  'sbalbi-kronenberger-spontaneous-valency-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {

@@ -1900,6 +1900,39 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 74,
     },
   },
+  {
+    id: 'sbalbi-kronenberger-spontaneous-valency-2026',
+    title: 'Breaking symmetry in nanoparticle superlattices via spontaneous valency',
+    source: 'Nicholas Sbalbi, Stephen Kronenberger, Hana Shinzawa, Matthew Ye, Arthi Jayaraman & Robert J. Macfarlane (Nature Materials, 2026)',
+    url: 'https://doi.org/10.1038/s41563-026-02787-0',
+    publishedAt: '2026-11-02',
+    stage: 'established',
+    tags: [
+      'nanoparticle-self-assembly',
+      'spontaneous-valency',
+      'isotropic-nanoparticles',
+      'electrostatic-tectons',
+      'charged-polymer-ligands',
+      'ligand-deformability',
+      'peg-reorganization',
+      'lower-coordination',
+      'low-density-superlattices',
+      'emergent-bond-directionality',
+      'scaffold-morphology',
+      'molecular-dynamics',
+    ],
+    summary:
+      'Experiments and simulations show that oppositely charged, deformable polymer-ligand coronas on otherwise isotropic nanoparticles reorganize at interparticle contacts and produce spontaneous effective valency. Increasing ligand deformability reduces particle coordination, packing density and lattice symmetry relative to hard-sphere expectations; particle size and ligand length provide assembly controls, while wide-angle X-ray scattering supports PEG alignment. This demonstrated geometric self-assembly is not evidence of magnetic exchange, electronic percolation, spintronic coupling, reconfigurable neural hardware or a HELIOS hopfion scaffold. Associated simulation setup/analysis code DOI: 10.5281/zenodo.23045198.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'sbalbi-kronenberger-spontaneous-valency-2026',
+      year: 2026,
+      title: 'Spontaneous-Valency Low-Coordination Nanoparticle Lattices (Sbalbi et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 75,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);
