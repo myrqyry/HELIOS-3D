@@ -28,6 +28,7 @@ describe('source registry', () => {
       ['kobori-cryptochrome-chiral-spin-2026', 'https://doi.org/10.1021/acs.jpclett.6c02747'],
       ['heimig-weber-res2-polaritonic-flatbands-2026', 'https://doi.org/10.1038/s41563-026-02776-3'],
       ['sbalbi-kronenberger-spontaneous-valency-2026', 'https://doi.org/10.1038/s41563-026-02787-0'],
+      ['ling-xiong-diffusive-memristor-hots-2026', 'https://doi.org/10.1038/s41563-026-02815-z'],
     ];
 
     for (const [id, url] of expected) {
@@ -102,6 +103,18 @@ describe('source registry', () => {
     expect(record?.tags).toContain('spontaneous-valency');
     expect(record?.summary).toContain('ligand deformability');
     expect(record?.summary).toContain('not evidence of magnetic exchange');
+  });
+
+  it('keeps the measured diffusive memristor system distinct from HELIOS magnetic reservoir claims', () => {
+    const record = researchRecords.find((item) => item.id === 'ling-xiong-diffusive-memristor-hots-2026');
+    expect(record?.publishedAt).toBe('2026-11-26');
+    expect(record?.evidenceLevel).toBe('DEMONSTRATED');
+    expect(record?.tags).toContain('tunable-relaxation');
+    expect(record?.summary).toContain('28 × 14');
+    expect(record?.summary).toContain('91.14% hardware');
+    expect(record?.summary).toContain('93.12% software');
+    expect(record?.summary).toContain('downsampled N-MNIST');
+    expect(record?.summary).toContain('or any magnetic hopfion');
   });
 
   it('does not report an incomplete registry as fully verified', () => {

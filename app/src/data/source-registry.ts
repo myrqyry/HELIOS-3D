@@ -87,6 +87,7 @@ const accessibleRecordIds = new Set([
   'kobori-cryptochrome-chiral-spin-2026',
   'heimig-weber-res2-polaritonic-flatbands-2026',
   'sbalbi-kronenberger-spontaneous-valency-2026',
+  'ling-xiong-diffusive-memristor-hots-2026',
 ]);
 
 const recordSources: SourceRegistryEntry[] = researchRecords.map((record) => {

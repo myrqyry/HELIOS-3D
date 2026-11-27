@@ -4,7 +4,7 @@ summary: "Interactive evidence mapping and literature analysis for HELIOS-3D."
 stage: established
 tags: ["DEMONSTRATED", "INFERRED", "PROPOSED"]
 figures: []
-updated: 2026-11-03
+updated: 2026-11-27
 ---
 import LiteratureTimeline from '../../../components/charts/LiteratureTimeline.tsx';
 import { ExpandableChunk, TermTooltip, MetricPopover } from '../../../components/ui';
@@ -992,6 +992,19 @@ Sbalbi, Kronenberger, Shinzawa, Ye, Jayaraman and Macfarlane, *Breaking symmetry
 **Candidate verification:** Sweep ligand deformability, contour length and nanoparticle size in the original simulation model; compare coordination-number distributions, radial distribution functions and diffraction-like structure factors. Only after reproducing the published trend test magnetic-particle analogues and measured spin/dipolar/electrical connectivity. This should stay alongside—not replace—HELIOS's planar-first demonstrator.
 </ExpandableChunk>
 
+<ExpandableChunk
+  title="Controlled Diffusive Memristor Arrays for Neuromorphic Temporal Processing (Ling et al., Nature Materials 2026)"
+  summary="Ag/Pt/HfO2 devices with programmable volatile relaxation, a 392-device time-surface array, and 91.14% two-layer hardware accuracy on downsampled N-MNIST."
+>
+Ling, Xiong, Huang et al., *Tunable diffusive memristor arrays for neuromorphic temporal computing*, *Nature Materials* (26 November 2026), DOI `10.1038/s41563-026-02815-z`, demonstrate that **stochastic metal-ion dynamics can be constrained without discarding their useful temporal memory**. In an Ag/Pt/HfO2/Pt device, a thin percolating Pt interfacial network and polycrystalline HfO2 grain boundaries guide silver filament motion. Characterization establishes lower switching variability, and tailored compliance-current / pulse-width protocols tune **volatile relaxation kinetics over two orders of magnitude**. `[DEMONSTRATED — device and array physics]`
+
+**The real computational result:** An experimentally fabricated **28 × 14 (392-element) diffusive-memristor array** generates short-term event time surfaces, while a **separate 248 × 256 memristive crossbar SoC** supports further clustering/classification for the **hierarchy-of-time-surfaces (HOTS)** algorithm. On **downsampled N-MNIST** event input, the two-layer hardware classifier reaches **91.14%** versus **93.12% software**; one-layer figures are **87.36% hardware** versus **91.16% software**. This is not a benchmark for full-resolution N-MNIST, all spiking tasks or independently trained individual artificial neurons. `[DEMONSTRATED — experiment-specific classifier]`
+
+**What HELIOS can reuse:** The **architecture and benchmark discipline**, not the identical ionic chemistry. Programmed/heterogeneous decay constants are a plausible way to partition a magnetic Brownian reservoir into distinct temporal receptive fields. Before assuming they help, use the authors' released HOTS Python code and measured layer-one/layer-two relaxation traces (https://github.com/Yunzhiumass/HOTS-using-diffusive-memristor) as a reproducible control, then compare against magnetic relaxation kernels inferred from actual simulated or measured spin-texture dynamics. `[PROPOSED]`
+
+**Evidence boundary:** The study did not implement spin textures or hopfions, test coupling to a magnetic reader, or report a complete matched wall-plug-energy benchmark establishing superiority over GPUs/CPUs; an abstract statement about energy efficiency cannot replace quantitative system power/latency measurements. The diffusive memristors have a **volatile** short-term response, not inherently persistent magnetic bits.
+</ExpandableChunk>
+
 ## 8. Evidence Lanes & Citation Map
 
 This section maps our conceptual framework and validation philosophy to empirical and theoretical literature through distinct evidence lanes.
@@ -1165,6 +1178,9 @@ This section maps our conceptual framework and validation philosophy to empirica
 
 
 
+
+### Evidence Lane: Programmable Volatile Relaxation for Temporal Hardware Computing
+- **Ling, Xiong et al. 2026 (Nature Materials):** An Ag/Pt-network/HfO2/Pt 392-element diffusive-memristor time-surface array with controllable relaxation (two orders of magnitude) and a separate 248 × 256 crossbar SoC demonstrates 91.14% two-layer HOTS hardware accuracy on *downsampled* N-MNIST. A magnetic BRC counterpart is not demonstrated; reproducible HOTS code and measured curves are available.
 
 ### Evidence Lane: Ligand-Driven Nanoparticle Superlattice Geometry
 - **Sbalbi, Kronenberger et al. 2026 (Nature Materials):** Flexible charged ligand coronas spontaneously create effective contact valency and lower-coordination isotropic-particle superlattices; PEG alignment corroborated by WAXS. Magnetic networking, spin transport, and HELIOS-specific scaffolds remain future hypotheses.

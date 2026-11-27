@@ -1933,6 +1933,41 @@ const seedResearchRecords: ResearchRecord[] = [
       order: 75,
     },
   },
+  {
+    id: 'ling-xiong-diffusive-memristor-hots-2026',
+    title: 'Tunable diffusive memristor arrays for neuromorphic temporal computing',
+    source: 'Yunzhi Ling, Zheshun Xiong, Yi Huang et al. (Nature Materials, 26 November 2026; 14 authors)',
+    url: 'https://doi.org/10.1038/s41563-026-02815-z',
+    publishedAt: '2026-11-26',
+    stage: 'established',
+    tags: [
+      'diffusive-memristors',
+      'ionic-filament-relaxation',
+      'silver-ions',
+      'platinum-percolation-interlayer',
+      'polycrystalline-hafnium-oxide',
+      'tunable-relaxation',
+      'device-uniformity',
+      'time-surfaces',
+      'HOTS',
+      'event-based-computing',
+      'neuromorphic-mnist',
+      'hardware-array-validation',
+      'neuromorphic-temporal-computing',
+      'physical-dynamics-benchmark',
+    ],
+    summary:
+      'Experimental Ag/Pt-interfacial-network/polycrystalline-HfO2/Pt volatile diffusive memristors use platinum percolation sites and oxide grain boundaries to confine Ag-ion migration and improve device uniformity. Compliance-current and pulse-width protocols tune relaxation over two orders of magnitude. A 28 × 14 diffusive-memristor time-surface array connects to a separate 248 × 256 memristive crossbar SoC for a two-layer hierarchy-of-time-surfaces (HOTS) classifier, reaching 91.14% hardware versus 93.12% software accuracy on downsampled N-MNIST. Published Python HOTS analysis code includes measured relaxation curves, but these numbers do not establish full-resolution performance, a measured system-level energy advantage, independently trained memristor neurons, or any magnetic hopfion or HELIOS Brownian reservoir implementation.',
+    evidenceLevel: 'DEMONSTRATED',
+    publicUse: 'timeline',
+    timeline: {
+      id: 'ling-xiong-diffusive-memristor-hots-2026',
+      year: 2026,
+      title: 'Tunable Diffusive-Memristor Time-Surface Hardware (Ling et al. 2026)',
+      tag: 'DEMONSTRATED',
+      order: 76,
+    },
+  },
 ];
 
 export const researchRecords = loadResearchRecords(seedResearchRecords);
